@@ -10443,15 +10443,30 @@
           "primary": false,
           "painted": true,
           "files": {
-            "portrait": "chars/netherarcher/ai/portrait.webp"
+            "portrait": "chars/netherarcher/ai/portrait.webp",
+            "body": "chars/netherarcher/ai/body.webp",
+            "front": "chars/netherarcher/ai/front.webp",
+            "side": "chars/netherarcher/ai/side.webp",
+            "back": "chars/netherarcher/ai/back.webp",
+            "sheet": "chars/netherarcher/ai/sheet.webp",
+            "sheetJson": "chars/netherarcher/ai/sheet.json"
           },
           "sizes": {
             "portrait": [
               384,
               384
+            ],
+            "frame": [
+              160,
+              184
             ]
           },
-          "animations": []
+          "animations": [
+            "idle",
+            "walk",
+            "walk_side",
+            "walk_up"
+          ]
         }
       ]
     },

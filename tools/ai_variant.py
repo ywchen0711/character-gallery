@@ -97,7 +97,7 @@ def build(cid):
         fig = ai_chibi.cut(im) if im is not None else None
         if fig is None:
             continue
-        if view == 'side':   # painted looking left; the gallery's side views face right
+        if view == 'side' and cid not in ai_chibi.PAINTED_RIGHT:   # painted looking left; the gallery's side views face right
             fig = fig.transpose(Image.FLIP_LEFT_RIGHT)
         fig.save(dst, 'WEBP', quality=Q, method=6)
     if not all(os.path.exists(os.path.join(out, f'{x}.webp')) for x in VIEWS):
