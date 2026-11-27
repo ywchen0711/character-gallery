@@ -5497,15 +5497,30 @@
           "primary": false,
           "painted": true,
           "files": {
-            "portrait": "chars/jiao/ai/portrait.webp"
+            "portrait": "chars/jiao/ai/portrait.webp",
+            "body": "chars/jiao/ai/body.webp",
+            "front": "chars/jiao/ai/front.webp",
+            "side": "chars/jiao/ai/side.webp",
+            "back": "chars/jiao/ai/back.webp",
+            "sheet": "chars/jiao/ai/sheet.webp",
+            "sheetJson": "chars/jiao/ai/sheet.json"
           },
           "sizes": {
             "portrait": [
               384,
               384
+            ],
+            "frame": [
+              160,
+              184
             ]
           },
-          "animations": []
+          "animations": [
+            "idle",
+            "walk",
+            "walk_side",
+            "walk_up"
+          ]
         }
       ]
     },
@@ -5582,15 +5597,30 @@
           "primary": false,
           "painted": true,
           "files": {
-            "portrait": "chars/crow/ai/portrait.webp"
+            "portrait": "chars/crow/ai/portrait.webp",
+            "body": "chars/crow/ai/body.webp",
+            "front": "chars/crow/ai/front.webp",
+            "side": "chars/crow/ai/side.webp",
+            "back": "chars/crow/ai/back.webp",
+            "sheet": "chars/crow/ai/sheet.webp",
+            "sheetJson": "chars/crow/ai/sheet.json"
           },
           "sizes": {
             "portrait": [
               384,
               384
+            ],
+            "frame": [
+              160,
+              184
             ]
           },
-          "animations": []
+          "animations": [
+            "idle",
+            "walk",
+            "walk_side",
+            "walk_up"
+          ]
         }
       ]
     },
@@ -5667,15 +5697,30 @@
           "primary": false,
           "painted": true,
           "files": {
-            "portrait": "chars/toad/ai/portrait.webp"
+            "portrait": "chars/toad/ai/portrait.webp",
+            "body": "chars/toad/ai/body.webp",
+            "front": "chars/toad/ai/front.webp",
+            "side": "chars/toad/ai/side.webp",
+            "back": "chars/toad/ai/back.webp",
+            "sheet": "chars/toad/ai/sheet.webp",
+            "sheetJson": "chars/toad/ai/sheet.json"
           },
           "sizes": {
             "portrait": [
               384,
               384
+            ],
+            "frame": [
+              160,
+              184
             ]
           },
-          "animations": []
+          "animations": [
+            "idle",
+            "walk",
+            "walk_side",
+            "walk_up"
+          ]
         }
       ]
     },
@@ -15058,15 +15103,30 @@
           "primary": false,
           "painted": true,
           "files": {
-            "portrait": "chars/sx_smith/ai/portrait.webp"
+            "portrait": "chars/sx_smith/ai/portrait.webp",
+            "body": "chars/sx_smith/ai/body.webp",
+            "front": "chars/sx_smith/ai/front.webp",
+            "side": "chars/sx_smith/ai/side.webp",
+            "back": "chars/sx_smith/ai/back.webp",
+            "sheet": "chars/sx_smith/ai/sheet.webp",
+            "sheetJson": "chars/sx_smith/ai/sheet.json"
           },
           "sizes": {
             "portrait": [
               384,
               384
+            ],
+            "frame": [
+              160,
+              184
             ]
           },
-          "animations": []
+          "animations": [
+            "idle",
+            "walk",
+            "walk_side",
+            "walk_up"
+          ]
         }
       ]
     },
@@ -15182,15 +15242,30 @@
           "primary": false,
           "painted": true,
           "files": {
-            "portrait": "chars/sx_founder/ai/portrait.webp"
+            "portrait": "chars/sx_founder/ai/portrait.webp",
+            "body": "chars/sx_founder/ai/body.webp",
+            "front": "chars/sx_founder/ai/front.webp",
+            "side": "chars/sx_founder/ai/side.webp",
+            "back": "chars/sx_founder/ai/back.webp",
+            "sheet": "chars/sx_founder/ai/sheet.webp",
+            "sheetJson": "chars/sx_founder/ai/sheet.json"
           },
           "sizes": {
             "portrait": [
               384,
               384
+            ],
+            "frame": [
+              160,
+              184
             ]
           },
-          "animations": []
+          "animations": [
+            "idle",
+            "walk",
+            "walk_side",
+            "walk_up"
+          ]
         }
       ]
     },
@@ -15306,15 +15381,30 @@
           "primary": false,
           "painted": true,
           "files": {
-            "portrait": "chars/sx_scout/ai/portrait.webp"
+            "portrait": "chars/sx_scout/ai/portrait.webp",
+            "body": "chars/sx_scout/ai/body.webp",
+            "front": "chars/sx_scout/ai/front.webp",
+            "side": "chars/sx_scout/ai/side.webp",
+            "back": "chars/sx_scout/ai/back.webp",
+            "sheet": "chars/sx_scout/ai/sheet.webp",
+            "sheetJson": "chars/sx_scout/ai/sheet.json"
           },
           "sizes": {
             "portrait": [
               384,
               384
+            ],
+            "frame": [
+              160,
+              184
             ]
           },
-          "animations": []
+          "animations": [
+            "idle",
+            "walk",
+            "walk_side",
+            "walk_up"
+          ]
         }
       ]
     },
@@ -15430,15 +15520,30 @@
           "primary": false,
           "painted": true,
           "files": {
-            "portrait": "chars/sx_disciple/ai/portrait.webp"
+            "portrait": "chars/sx_disciple/ai/portrait.webp",
+            "body": "chars/sx_disciple/ai/body.webp",
+            "front": "chars/sx_disciple/ai/front.webp",
+            "side": "chars/sx_disciple/ai/side.webp",
+            "back": "chars/sx_disciple/ai/back.webp",
+            "sheet": "chars/sx_disciple/ai/sheet.webp",
+            "sheetJson": "chars/sx_disciple/ai/sheet.json"
           },
           "sizes": {
             "portrait": [
               384,
               384
+            ],
+            "frame": [
+              160,
+              184
             ]
           },
-          "animations": []
+          "animations": [
+            "idle",
+            "walk",
+            "walk_side",
+            "walk_up"
+          ]
         }
       ]
     },
@@ -15554,15 +15659,30 @@
           "primary": false,
           "painted": true,
           "files": {
-            "portrait": "chars/sx_archer/ai/portrait.webp"
+            "portrait": "chars/sx_archer/ai/portrait.webp",
+            "body": "chars/sx_archer/ai/body.webp",
+            "front": "chars/sx_archer/ai/front.webp",
+            "side": "chars/sx_archer/ai/side.webp",
+            "back": "chars/sx_archer/ai/back.webp",
+            "sheet": "chars/sx_archer/ai/sheet.webp",
+            "sheetJson": "chars/sx_archer/ai/sheet.json"
           },
           "sizes": {
             "portrait": [
               384,
               384
+            ],
+            "frame": [
+              160,
+              184
             ]
           },
-          "animations": []
+          "animations": [
+            "idle",
+            "walk",
+            "walk_side",
+            "walk_up"
+          ]
         }
       ]
     },
@@ -15678,15 +15798,30 @@
           "primary": false,
           "painted": true,
           "files": {
-            "portrait": "chars/sx_saber/ai/portrait.webp"
+            "portrait": "chars/sx_saber/ai/portrait.webp",
+            "body": "chars/sx_saber/ai/body.webp",
+            "front": "chars/sx_saber/ai/front.webp",
+            "side": "chars/sx_saber/ai/side.webp",
+            "back": "chars/sx_saber/ai/back.webp",
+            "sheet": "chars/sx_saber/ai/sheet.webp",
+            "sheetJson": "chars/sx_saber/ai/sheet.json"
           },
           "sizes": {
             "portrait": [
               384,
               384
+            ],
+            "frame": [
+              160,
+              184
             ]
           },
-          "animations": []
+          "animations": [
+            "idle",
+            "walk",
+            "walk_side",
+            "walk_up"
+          ]
         }
       ]
     },
@@ -15802,15 +15937,30 @@
           "primary": false,
           "painted": true,
           "files": {
-            "portrait": "chars/sx_sword/ai/portrait.webp"
+            "portrait": "chars/sx_sword/ai/portrait.webp",
+            "body": "chars/sx_sword/ai/body.webp",
+            "front": "chars/sx_sword/ai/front.webp",
+            "side": "chars/sx_sword/ai/side.webp",
+            "back": "chars/sx_sword/ai/back.webp",
+            "sheet": "chars/sx_sword/ai/sheet.webp",
+            "sheetJson": "chars/sx_sword/ai/sheet.json"
           },
           "sizes": {
             "portrait": [
               384,
               384
+            ],
+            "frame": [
+              160,
+              184
             ]
           },
-          "animations": []
+          "animations": [
+            "idle",
+            "walk",
+            "walk_side",
+            "walk_up"
+          ]
         }
       ]
     },
@@ -15926,15 +16076,30 @@
           "primary": false,
           "painted": true,
           "files": {
-            "portrait": "chars/sx_hidden/ai/portrait.webp"
+            "portrait": "chars/sx_hidden/ai/portrait.webp",
+            "body": "chars/sx_hidden/ai/body.webp",
+            "front": "chars/sx_hidden/ai/front.webp",
+            "side": "chars/sx_hidden/ai/side.webp",
+            "back": "chars/sx_hidden/ai/back.webp",
+            "sheet": "chars/sx_hidden/ai/sheet.webp",
+            "sheetJson": "chars/sx_hidden/ai/sheet.json"
           },
           "sizes": {
             "portrait": [
               384,
               384
+            ],
+            "frame": [
+              160,
+              184
             ]
           },
-          "animations": []
+          "animations": [
+            "idle",
+            "walk",
+            "walk_side",
+            "walk_up"
+          ]
         }
       ]
     },
@@ -16050,15 +16215,30 @@
           "primary": false,
           "painted": true,
           "files": {
-            "portrait": "chars/sx_spear/ai/portrait.webp"
+            "portrait": "chars/sx_spear/ai/portrait.webp",
+            "body": "chars/sx_spear/ai/body.webp",
+            "front": "chars/sx_spear/ai/front.webp",
+            "side": "chars/sx_spear/ai/side.webp",
+            "back": "chars/sx_spear/ai/back.webp",
+            "sheet": "chars/sx_spear/ai/sheet.webp",
+            "sheetJson": "chars/sx_spear/ai/sheet.json"
           },
           "sizes": {
             "portrait": [
               384,
               384
+            ],
+            "frame": [
+              160,
+              184
             ]
           },
-          "animations": []
+          "animations": [
+            "idle",
+            "walk",
+            "walk_side",
+            "walk_up"
+          ]
         }
       ]
     },
@@ -16174,15 +16354,30 @@
           "primary": false,
           "painted": true,
           "files": {
-            "portrait": "chars/sx_inner/ai/portrait.webp"
+            "portrait": "chars/sx_inner/ai/portrait.webp",
+            "body": "chars/sx_inner/ai/body.webp",
+            "front": "chars/sx_inner/ai/front.webp",
+            "side": "chars/sx_inner/ai/side.webp",
+            "back": "chars/sx_inner/ai/back.webp",
+            "sheet": "chars/sx_inner/ai/sheet.webp",
+            "sheetJson": "chars/sx_inner/ai/sheet.json"
           },
           "sizes": {
             "portrait": [
               384,
               384
+            ],
+            "frame": [
+              160,
+              184
             ]
           },
-          "animations": []
+          "animations": [
+            "idle",
+            "walk",
+            "walk_side",
+            "walk_up"
+          ]
         }
       ]
     },
