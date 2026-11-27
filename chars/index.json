@@ -4241,15 +4241,30 @@
           "primary": false,
           "painted": true,
           "files": {
-            "portrait": "chars/xiaolian/ai/portrait.webp"
+            "portrait": "chars/xiaolian/ai/portrait.webp",
+            "body": "chars/xiaolian/ai/body.webp",
+            "front": "chars/xiaolian/ai/front.webp",
+            "side": "chars/xiaolian/ai/side.webp",
+            "back": "chars/xiaolian/ai/back.webp",
+            "sheet": "chars/xiaolian/ai/sheet.webp",
+            "sheetJson": "chars/xiaolian/ai/sheet.json"
           },
           "sizes": {
             "portrait": [
               384,
               384
+            ],
+            "frame": [
+              160,
+              184
             ]
           },
-          "animations": []
+          "animations": [
+            "idle",
+            "walk",
+            "walk_side",
+            "walk_up"
+          ]
         }
       ]
     },
@@ -4882,15 +4897,30 @@
           "primary": false,
           "painted": true,
           "files": {
-            "portrait": "chars/ape/ai/portrait.webp"
+            "portrait": "chars/ape/ai/portrait.webp",
+            "body": "chars/ape/ai/body.webp",
+            "front": "chars/ape/ai/front.webp",
+            "side": "chars/ape/ai/side.webp",
+            "back": "chars/ape/ai/back.webp",
+            "sheet": "chars/ape/ai/sheet.webp",
+            "sheetJson": "chars/ape/ai/sheet.json"
           },
           "sizes": {
             "portrait": [
               384,
               384
+            ],
+            "frame": [
+              160,
+              184
             ]
           },
-          "animations": []
+          "animations": [
+            "idle",
+            "walk",
+            "walk_side",
+            "walk_up"
+          ]
         }
       ]
     },
@@ -4967,15 +4997,30 @@
           "primary": false,
           "painted": true,
           "files": {
-            "portrait": "chars/tiger/ai/portrait.webp"
+            "portrait": "chars/tiger/ai/portrait.webp",
+            "body": "chars/tiger/ai/body.webp",
+            "front": "chars/tiger/ai/front.webp",
+            "side": "chars/tiger/ai/side.webp",
+            "back": "chars/tiger/ai/back.webp",
+            "sheet": "chars/tiger/ai/sheet.webp",
+            "sheetJson": "chars/tiger/ai/sheet.json"
           },
           "sizes": {
             "portrait": [
               384,
               384
+            ],
+            "frame": [
+              160,
+              184
             ]
           },
-          "animations": []
+          "animations": [
+            "idle",
+            "walk",
+            "walk_side",
+            "walk_up"
+          ]
         }
       ]
     },
@@ -5052,15 +5097,30 @@
           "primary": false,
           "painted": true,
           "files": {
-            "portrait": "chars/lion/ai/portrait.webp"
+            "portrait": "chars/lion/ai/portrait.webp",
+            "body": "chars/lion/ai/body.webp",
+            "front": "chars/lion/ai/front.webp",
+            "side": "chars/lion/ai/side.webp",
+            "back": "chars/lion/ai/back.webp",
+            "sheet": "chars/lion/ai/sheet.webp",
+            "sheetJson": "chars/lion/ai/sheet.json"
           },
           "sizes": {
             "portrait": [
               384,
               384
+            ],
+            "frame": [
+              160,
+              184
             ]
           },
-          "animations": []
+          "animations": [
+            "idle",
+            "walk",
+            "walk_side",
+            "walk_up"
+          ]
         }
       ]
     },
@@ -5137,15 +5197,30 @@
           "primary": false,
           "painted": true,
           "files": {
-            "portrait": "chars/jiangshi/ai/portrait.webp"
+            "portrait": "chars/jiangshi/ai/portrait.webp",
+            "body": "chars/jiangshi/ai/body.webp",
+            "front": "chars/jiangshi/ai/front.webp",
+            "side": "chars/jiangshi/ai/side.webp",
+            "back": "chars/jiangshi/ai/back.webp",
+            "sheet": "chars/jiangshi/ai/sheet.webp",
+            "sheetJson": "chars/jiangshi/ai/sheet.json"
           },
           "sizes": {
             "portrait": [
               384,
               384
+            ],
+            "frame": [
+              160,
+              184
             ]
           },
-          "animations": []
+          "animations": [
+            "idle",
+            "walk",
+            "walk_side",
+            "walk_up"
+          ]
         }
       ]
     },
@@ -5222,15 +5297,30 @@
           "primary": false,
           "painted": true,
           "files": {
-            "portrait": "chars/shanxiao/ai/portrait.webp"
+            "portrait": "chars/shanxiao/ai/portrait.webp",
+            "body": "chars/shanxiao/ai/body.webp",
+            "front": "chars/shanxiao/ai/front.webp",
+            "side": "chars/shanxiao/ai/side.webp",
+            "back": "chars/shanxiao/ai/back.webp",
+            "sheet": "chars/shanxiao/ai/sheet.webp",
+            "sheetJson": "chars/shanxiao/ai/sheet.json"
           },
           "sizes": {
             "portrait": [
               384,
               384
+            ],
+            "frame": [
+              160,
+              184
             ]
           },
-          "animations": []
+          "animations": [
+            "idle",
+            "walk",
+            "walk_side",
+            "walk_up"
+          ]
         }
       ]
     },
@@ -5307,15 +5397,30 @@
           "primary": false,
           "painted": true,
           "files": {
-            "portrait": "chars/fox/ai/portrait.webp"
+            "portrait": "chars/fox/ai/portrait.webp",
+            "body": "chars/fox/ai/body.webp",
+            "front": "chars/fox/ai/front.webp",
+            "side": "chars/fox/ai/side.webp",
+            "back": "chars/fox/ai/back.webp",
+            "sheet": "chars/fox/ai/sheet.webp",
+            "sheetJson": "chars/fox/ai/sheet.json"
           },
           "sizes": {
             "portrait": [
               384,
               384
+            ],
+            "frame": [
+              160,
+              184
             ]
           },
-          "animations": []
+          "animations": [
+            "idle",
+            "walk",
+            "walk_side",
+            "walk_up"
+          ]
         }
       ]
     },
@@ -13615,15 +13720,30 @@
           "primary": false,
           "painted": true,
           "files": {
-            "portrait": "chars/icebat/ai/portrait.webp"
+            "portrait": "chars/icebat/ai/portrait.webp",
+            "body": "chars/icebat/ai/body.webp",
+            "front": "chars/icebat/ai/front.webp",
+            "side": "chars/icebat/ai/side.webp",
+            "back": "chars/icebat/ai/back.webp",
+            "sheet": "chars/icebat/ai/sheet.webp",
+            "sheetJson": "chars/icebat/ai/sheet.json"
           },
           "sizes": {
             "portrait": [
               384,
               384
+            ],
+            "frame": [
+              160,
+              184
             ]
           },
-          "animations": []
+          "animations": [
+            "idle",
+            "walk",
+            "walk_side",
+            "walk_up"
+          ]
         }
       ]
     },
@@ -13702,15 +13822,30 @@
           "primary": false,
           "painted": true,
           "files": {
-            "portrait": "chars/snowmonkey/ai/portrait.webp"
+            "portrait": "chars/snowmonkey/ai/portrait.webp",
+            "body": "chars/snowmonkey/ai/body.webp",
+            "front": "chars/snowmonkey/ai/front.webp",
+            "side": "chars/snowmonkey/ai/side.webp",
+            "back": "chars/snowmonkey/ai/back.webp",
+            "sheet": "chars/snowmonkey/ai/sheet.webp",
+            "sheetJson": "chars/snowmonkey/ai/sheet.json"
           },
           "sizes": {
             "portrait": [
               384,
               384
+            ],
+            "frame": [
+              160,
+              184
             ]
           },
-          "animations": []
+          "animations": [
+            "idle",
+            "walk",
+            "walk_side",
+            "walk_up"
+          ]
         }
       ]
     },
@@ -13789,15 +13924,30 @@
           "primary": false,
           "painted": true,
           "files": {
-            "portrait": "chars/snowsprite/ai/portrait.webp"
+            "portrait": "chars/snowsprite/ai/portrait.webp",
+            "body": "chars/snowsprite/ai/body.webp",
+            "front": "chars/snowsprite/ai/front.webp",
+            "side": "chars/snowsprite/ai/side.webp",
+            "back": "chars/snowsprite/ai/back.webp",
+            "sheet": "chars/snowsprite/ai/sheet.webp",
+            "sheetJson": "chars/snowsprite/ai/sheet.json"
           },
           "sizes": {
             "portrait": [
               384,
               384
+            ],
+            "frame": [
+              160,
+              184
             ]
           },
-          "animations": []
+          "animations": [
+            "idle",
+            "walk",
+            "walk_side",
+            "walk_up"
+          ]
         }
       ]
     },
@@ -13876,15 +14026,30 @@
           "primary": false,
           "painted": true,
           "files": {
-            "portrait": "chars/iceboar/ai/portrait.webp"
+            "portrait": "chars/iceboar/ai/portrait.webp",
+            "body": "chars/iceboar/ai/body.webp",
+            "front": "chars/iceboar/ai/front.webp",
+            "side": "chars/iceboar/ai/side.webp",
+            "back": "chars/iceboar/ai/back.webp",
+            "sheet": "chars/iceboar/ai/sheet.webp",
+            "sheetJson": "chars/iceboar/ai/sheet.json"
           },
           "sizes": {
             "portrait": [
               384,
               384
+            ],
+            "frame": [
+              160,
+              184
             ]
           },
-          "animations": []
+          "animations": [
+            "idle",
+            "walk",
+            "walk_side",
+            "walk_up"
+          ]
         }
       ]
     },
@@ -13963,15 +14128,30 @@
           "primary": false,
           "painted": true,
           "files": {
-            "portrait": "chars/icejiangshi/ai/portrait.webp"
+            "portrait": "chars/icejiangshi/ai/portrait.webp",
+            "body": "chars/icejiangshi/ai/body.webp",
+            "front": "chars/icejiangshi/ai/front.webp",
+            "side": "chars/icejiangshi/ai/side.webp",
+            "back": "chars/icejiangshi/ai/back.webp",
+            "sheet": "chars/icejiangshi/ai/sheet.webp",
+            "sheetJson": "chars/icejiangshi/ai/sheet.json"
           },
           "sizes": {
             "portrait": [
               384,
               384
+            ],
+            "frame": [
+              160,
+              184
             ]
           },
-          "animations": []
+          "animations": [
+            "idle",
+            "walk",
+            "walk_side",
+            "walk_up"
+          ]
         }
       ]
     },
@@ -14050,15 +14230,30 @@
           "primary": false,
           "painted": true,
           "files": {
-            "portrait": "chars/bellfire/ai/portrait.webp"
+            "portrait": "chars/bellfire/ai/portrait.webp",
+            "body": "chars/bellfire/ai/body.webp",
+            "front": "chars/bellfire/ai/front.webp",
+            "side": "chars/bellfire/ai/side.webp",
+            "back": "chars/bellfire/ai/back.webp",
+            "sheet": "chars/bellfire/ai/sheet.webp",
+            "sheetJson": "chars/bellfire/ai/sheet.json"
           },
           "sizes": {
             "portrait": [
               384,
               384
+            ],
+            "frame": [
+              160,
+              184
             ]
           },
-          "animations": []
+          "animations": [
+            "idle",
+            "walk",
+            "walk_side",
+            "walk_up"
+          ]
         }
       ]
     },
@@ -14137,15 +14332,30 @@
           "primary": false,
           "painted": true,
           "files": {
-            "portrait": "chars/bellpuppet/ai/portrait.webp"
+            "portrait": "chars/bellpuppet/ai/portrait.webp",
+            "body": "chars/bellpuppet/ai/body.webp",
+            "front": "chars/bellpuppet/ai/front.webp",
+            "side": "chars/bellpuppet/ai/side.webp",
+            "back": "chars/bellpuppet/ai/back.webp",
+            "sheet": "chars/bellpuppet/ai/sheet.webp",
+            "sheetJson": "chars/bellpuppet/ai/sheet.json"
           },
           "sizes": {
             "portrait": [
               384,
               384
+            ],
+            "frame": [
+              160,
+              184
             ]
           },
-          "animations": []
+          "animations": [
+            "idle",
+            "walk",
+            "walk_side",
+            "walk_up"
+          ]
         }
       ]
     },
@@ -14224,15 +14434,30 @@
           "primary": false,
           "painted": true,
           "files": {
-            "portrait": "chars/goldbone/ai/portrait.webp"
+            "portrait": "chars/goldbone/ai/portrait.webp",
+            "body": "chars/goldbone/ai/body.webp",
+            "front": "chars/goldbone/ai/front.webp",
+            "side": "chars/goldbone/ai/side.webp",
+            "back": "chars/goldbone/ai/back.webp",
+            "sheet": "chars/goldbone/ai/sheet.webp",
+            "sheetJson": "chars/goldbone/ai/sheet.json"
           },
           "sizes": {
             "portrait": [
               384,
               384
+            ],
+            "frame": [
+              160,
+              184
             ]
           },
-          "animations": []
+          "animations": [
+            "idle",
+            "walk",
+            "walk_side",
+            "walk_up"
+          ]
         }
       ]
     },
@@ -14311,15 +14536,30 @@
           "primary": false,
           "painted": true,
           "files": {
-            "portrait": "chars/jadetoad/ai/portrait.webp"
+            "portrait": "chars/jadetoad/ai/portrait.webp",
+            "body": "chars/jadetoad/ai/body.webp",
+            "front": "chars/jadetoad/ai/front.webp",
+            "side": "chars/jadetoad/ai/side.webp",
+            "back": "chars/jadetoad/ai/back.webp",
+            "sheet": "chars/jadetoad/ai/sheet.webp",
+            "sheetJson": "chars/jadetoad/ai/sheet.json"
           },
           "sizes": {
             "portrait": [
               384,
               384
+            ],
+            "frame": [
+              160,
+              184
             ]
           },
-          "animations": []
+          "animations": [
+            "idle",
+            "walk",
+            "walk_side",
+            "walk_up"
+          ]
         }
       ]
     },
@@ -14398,15 +14638,30 @@
           "primary": false,
           "painted": true,
           "files": {
-            "portrait": "chars/greatbell/ai/portrait.webp"
+            "portrait": "chars/greatbell/ai/portrait.webp",
+            "body": "chars/greatbell/ai/body.webp",
+            "front": "chars/greatbell/ai/front.webp",
+            "side": "chars/greatbell/ai/side.webp",
+            "back": "chars/greatbell/ai/back.webp",
+            "sheet": "chars/greatbell/ai/sheet.webp",
+            "sheetJson": "chars/greatbell/ai/sheet.json"
           },
           "sizes": {
             "portrait": [
               384,
               384
+            ],
+            "frame": [
+              160,
+              184
             ]
           },
-          "animations": []
+          "animations": [
+            "idle",
+            "walk",
+            "walk_side",
+            "walk_up"
+          ]
         }
       ]
     },
