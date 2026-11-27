@@ -1,0 +1,41 @@
+{
+  "image": "sheet.webp",
+  "frameWidth": 160,
+  "frameHeight": 184,
+  "anchor": {
+    "x": 80,
+    "y": 180,
+    "note": "feet centre in each cell"
+  },
+  "animations": {
+    "idle": {
+      "row": 0,
+      "frames": 1,
+      "fps": 1,
+      "loop": true,
+      "note": "painted front view (a still)"
+    },
+    "walk": {
+      "row": 1,
+      "frames": 1,
+      "fps": 1,
+      "loop": true,
+      "note": "the front view again; no walk frames"
+    },
+    "walk_side": {
+      "row": 2,
+      "frames": 1,
+      "fps": 1,
+      "loop": true,
+      "note": "side view, faces right; mirror horizontally for left (a still)"
+    },
+    "walk_up": {
+      "row": 3,
+      "frames": 1,
+      "fps": 1,
+      "loop": true,
+      "note": "back view (a still)"
+    }
+  },
+  "painted": true
+}

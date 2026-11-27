@@ -16,7 +16,9 @@
     ['body', { zh: '全身', en: 'Body' }], ['body4x', { zh: '全身 4x', en: 'Body 4x' }],
     ['sheet', { zh: '動畫表', en: 'Sprite sheet' }], ['sheet4x', { zh: '動畫表 4x', en: 'Sprite sheet 4x' }],
     ['sheetJson', { zh: '動畫表 JSON', en: 'Sheet JSON' }],
+    ['front', { zh: '正面', en: 'Front' }], ['side', { zh: '側面', en: 'Side' }], ['back', { zh: '背面', en: 'Back' }],
   ];
+  const VIEWS = [['front', { zh: '正面', en: 'Front' }], ['side', { zh: '側面', en: 'Side' }], ['back', { zh: '背面', en: 'Back' }]];
   const store = {
     get(k, d) { try { return localStorage.getItem(k) || d; } catch (e) { return d; } },
     set(k, v) { try { localStorage.setItem(k, v); } catch (e) { /* storage blocked */ } },
@@ -29,19 +31,38 @@
   let open = null;
 
   const t = (o) => (o && (o[lang] || o.zh)) || '';
-  const img = (src) => new Promise((ok, bad) => { const i = new Image(); i.onload = () => ok(i); i.onerror = () => bad(new Error('image ' + src)); i.src = src; });
+  // at most 24 downloads at a time: the gallery loads well over a thousand small files
+  let busy = 0; const queue = [];
+  const limit = (job) => new Promise((ok, bad) => {
+    const run = () => { busy++; job().then(ok, bad).finally(() => { busy--; if (queue.length) queue.shift()(); }); };
+    if (busy < 24) run(); else queue.push(run);
+  });
+  const img = (src) => limit(() => new Promise((ok, bad) => { const i = new Image(); i.onload = () => ok(i); i.onerror = () => bad(new Error('image ' + src)); i.src = src; }));
+  const getJson = (src) => limit(() => fetch(src).then((r) => r.json()));
   const fit = (h, target) => Math.max(1, Math.round(target / h));
   const fitDown = (h, room) => Math.max(1, Math.floor(room / h));
 
+  // painted (non-pixel) styles are drawn smooth at any scale, sharp on high-DPI screens
+  const isPainted = (v) => !!(v.painted || (DATA.styles[v.style] || {}).painted);
+  // size a canvas for a w x h picture at `scale`; painted: device pixels with a CSS size; pixel art: whole pixels
+  function sizeCanvas(canvas, w, h, scale, smooth) {
+    const k = smooth ? (window.devicePixelRatio || 1) : 1;
+    const cw = Math.max(1, Math.round(w * scale)), ch = Math.max(1, Math.round(h * scale));
+    canvas.width = Math.round(cw * k); canvas.height = Math.round(ch * k);
+    canvas.classList.toggle('painted', !!smooth);
+    canvas.style.width = smooth ? cw + 'px' : ''; canvas.style.height = '';
+    const c = canvas.getContext('2d'); c.imageSmoothingEnabled = !!smooth; if (smooth) c.imageSmoothingQuality = 'high';
+    return c;
+  }
   // one sheet animation in a canvas, fixed timestep
   function player(canvas, v, anim, scale) {
-    const m = v._meta, fw = m.frameWidth, fh = m.frameHeight;
+    const m = v._meta, fw = m.frameWidth, fh = m.frameHeight, smooth = isPainted(v);
     const p = { canvas, anim, frame: 0, acc: 0 };
-    canvas.width = fw * scale; canvas.height = fh * scale;
+    sizeCanvas(canvas, fw, fh, scale, smooth);
     p.draw = () => {
       const a = m.animations[p.anim]; const c = canvas.getContext('2d');
-      c.imageSmoothingEnabled = false; c.clearRect(0, 0, canvas.width, canvas.height);
-      c.drawImage(v._sheet, p.frame * fw, a.row * fh, fw, fh, 0, 0, fw * scale, fh * scale);
+      c.imageSmoothingEnabled = smooth; c.clearRect(0, 0, canvas.width, canvas.height);
+      c.drawImage(v._sheet, p.frame * fw, a.row * fh, fw, fh, 0, 0, canvas.width, canvas.height);
     };
     p.tick = (dt) => {
       const a = m.animations[p.anim]; p.acc += dt; const step = 1 / a.fps; let ch = false;
@@ -61,9 +82,8 @@
     players.forEach((p) => { if (p.canvas.isConnected) p.tick(dt); else players.delete(p); });
     requestAnimationFrame(loop);
   }
-  function still(canvas, image, scale) {
-    canvas.width = image.width * scale; canvas.height = image.height * scale;
-    const c = canvas.getContext('2d'); c.imageSmoothingEnabled = false;
+  function still(canvas, image, scale, smooth) {
+    const c = sizeCanvas(canvas, image.width, image.height, scale, smooth);
     c.drawImage(image, 0, 0, canvas.width, canvas.height);
   }
   const styleName = (s) => t(DATA.styles[s].name);
@@ -111,8 +131,13 @@
       b.append(nm, el('div', 'stylelab', styleName(v.style)));
       b.addEventListener('click', () => showDetail(c, v.style));
       grid.appendChild(b);
-      still(pc, v._por, fit(Math.max(v._por.height, v._por.width * 0.875), 128));
-      player(bc, v, firstAnim(v), fit(v._meta.frameHeight, 128));
+      if (isPainted(v)) {
+        still(pc, v._por, 128 / Math.max(v._por.height, v._por.width), true);
+        if (v._sheet) player(bc, v, firstAnim(v), 128 / v._meta.frameHeight); else bc.remove();
+      } else {
+        still(pc, v._por, fit(Math.max(v._por.height, v._por.width * 0.875), 128));
+        player(bc, v, firstAnim(v), fit(v._meta.frameHeight, 128));
+      }
     }
   }
 
@@ -126,8 +151,11 @@
     const monster = c.kind === 'monster';
     const tierTxt = c.tier ? (lang === 'zh' ? `第 ${c.tier} 階 · ` : `Tier ${c.tier} · `) : '';
     const what = monster ? tierTxt + (lang === 'zh' ? '棲地：' : 'Habitat: ') + t(c.habitat) : (lang === 'zh' ? '兵器：' : 'Weapon: ') + t(c.weapon);
-    $('#d-meta').textContent = what + ' · ' +
-      (lang === 'zh' ? `${monster ? '戰鬥圖' : '頭像'} ${v.sizes.portrait.join('×')}，${v.colours.portrait} 色；角色格 ${v.sizes.frame.join('×')}`
+    const painted = isPainted(v);
+    $('#d-meta').textContent = what + ' · ' + (painted ? (lang === 'zh'
+      ? `AI 手繪頭像 ${v.sizes.portrait.join('×')}` + (v.sizes.frame ? `；全身格 ${v.sizes.frame.join('×')}` : '；全身圖還在畫')
+      : `AI-painted portrait ${v.sizes.portrait.join('×')}` + (v.sizes.frame ? `; full-body cell ${v.sizes.frame.join('×')}` : '; full body not painted yet')) :
+      lang === 'zh' ? `${monster ? '戰鬥圖' : '頭像'} ${v.sizes.portrait.join('×')}，${v.colours.portrait} 色；角色格 ${v.sizes.frame.join('×')}`
         : `${monster ? 'battle picture' : 'portrait'} ${v.sizes.portrait.join('×')}, ${v.colours.portrait} colours; sprite cell ${v.sizes.frame.join('×')}`);
     $('#d-por').closest('figure').querySelector('figcaption').textContent = monster ? (lang === 'zh' ? '戰鬥圖' : 'Battle picture') : (lang === 'zh' ? '頭像' : 'Portrait');
     $('#d-chi').closest('figure').querySelector('figcaption').textContent = monster ? (lang === 'zh' ? '地圖小圖' : 'Field sprite') : (lang === 'zh' ? '全身' : 'Full body');
@@ -138,13 +166,14 @@
     });
     $('#d-blurb').textContent = monster ? t(c.faction === 'foe' ? FOE_BLURB : BEAST_BLURB) : t(DATA.styles[v.style].blurb);
     const box = $('#d-anims'); box.textContent = '';
-    v.animations.forEach((n) => {
+    if (!painted) v.animations.forEach((n) => {
       const b = el('button', 'chip' + (n === open.anim ? ' on' : ''), t(ANIM_NAMES[n]) || n); b.type = 'button';
       b.addEventListener('click', () => { open.anim = n; open.player.set(n); box.querySelectorAll('.chip').forEach((x) => x.classList.toggle('on', x === b)); });
       box.appendChild(b);
     });
     const dl = $('#d-dl'); dl.textContent = '';
     for (const [k, label] of DL) {
+      if (!v.files[k]) continue;
       const a = el('a', null, t(label)); a.href = v.files[k]; a.download = `${c.id}-${v.style}-${v.files[k].split('/').pop()}`;
       dl.appendChild(a);
     }
@@ -157,9 +186,27 @@
     fillDetail();
     const room = window.innerWidth < 600 ? Math.min(300, window.innerWidth - 90) : 300;
     $('#d-por').classList.toggle('nesframe', v.style === 'nes' || v.style === 'sango' || v.style === 'nes_old');
-    still($('#d-por'), v._por, fitDown(v._por.height + (v.style === 'nes' || v.style === 'sango' || v.style === 'nes_old' ? 8 : 0), room));
     players.forEach((p) => { if (p.canvas.id === 'd-chi') players.delete(p); });
-    open.player = player($('#d-chi'), v, open.anim, fitDown(v._meta.frameHeight, room));
+    const painted = isPainted(v), chiFig = $('#d-chi').closest('figure'), viewFig = $('#d-views');
+    chiFig.hidden = painted; viewFig.hidden = !painted;
+    if (painted) {
+      // the portrait, then the three painted views side by side (no animation)
+      still($('#d-por'), v._por, Math.min(1, room / v._por.height), true);
+      open.player = null;
+      const box = $('#d-viewbox'); box.textContent = '';
+      const ims = VIEWS.map(([k]) => v._views && v._views[k]).filter(Boolean);
+      $('#d-viewcap').textContent = ims.length ? VIEWS.map(([, l]) => t(l)).join(' · ')
+        : (lang === 'zh' ? '全身圖還在畫，之後補上' : 'Full body still being painted');
+      if (ims.length) {
+        const gap = 10, wide = (viewFig.clientWidth || 420) - 20;
+        const tall = Math.max(...ims.map((i) => i.height)), sum = ims.reduce((a, i) => a + i.width, 0);
+        const k = Math.min(1.5, 280 / tall, (wide - gap * (ims.length - 1)) / sum);
+        ims.forEach((im) => { const cv = el('canvas'); box.appendChild(cv); still(cv, im, k, true); });
+      }
+    } else {
+      still($('#d-por'), v._por, fitDown(v._por.height + (v.style === 'nes' || v.style === 'sango' || v.style === 'nes_old' ? 8 : 0), room));
+      open.player = player($('#d-chi'), v, open.anim, fitDown(v._meta.frameHeight, room));
+    }
     $('#close').focus();
   }
   function hideDetail() { $('#detail').hidden = true; document.body.classList.remove('locked'); open = null; }
@@ -318,8 +365,11 @@
     const jobs = [];
     for (const c of data.characters) {
       for (const v of c.variants) {
-        jobs.push(Promise.all([img(v.files.portrait), img(v.files.sheet), fetch(v.files.sheetJson).then((r) => r.json())])
-          .then(([p, s, m]) => { v._por = p; v._sheet = s; v._meta = m; }));
+        const views = isPainted(v) ? VIEWS.filter(([k]) => v.files[k]).map(([k]) => img(v.files[k]).then((i) => [k, i])) : [];
+        jobs.push(Promise.all([img(v.files.portrait), v.files.sheet ? img(v.files.sheet) : null,
+          v.files.sheetJson ? getJson(v.files.sheetJson) : null, Promise.all(views)])
+          .then(([p, s, m, vs]) => { v._por = p; v._sheet = s; v._meta = m; v._views = Object.fromEntries(vs); })
+          .catch((e) => { if (!isPainted(v)) throw e; v._bad = true; }));   // a painted variant that fails to load is left out
       }
     }
     for (const g of Object.values(data.groups || {})) {
@@ -328,6 +378,7 @@
       if (gf.nesTall) jobs.push(img(gf.nesTall).then((i) => { g._tall = i; }));
     }
     await Promise.all(jobs);
+    for (const c of data.characters) c.variants = c.variants.filter((v) => !v._bad);
     applyLang();
     window.addEventListener('resize', hero);
     requestAnimationFrame(loop);

@@ -91,6 +91,17 @@
         "zh": "每個角色 3 色加透明的 16×16 小人與兩格步行，配簡單的頭像視窗。",
         "en": "16×16 sprites in 3 colours plus transparency with a two-frame walk, and a simple portrait window."
       }
+    },
+    "ai": {
+      "name": {
+        "zh": "AI 手繪",
+        "en": "AI painted"
+      },
+      "blurb": {
+        "zh": "在本機用 Animagine XL 4.0（CreativeML Open RAIL++-M 授權）畫的插畫風：384×384 半身頭像（去背），以及正面、側面、背面三張 Q 版全身圖（不加像素 LoRA，從純色背景裁下）。沒有逐格動畫，動畫表每列只放一張靜止圖。",
+        "en": "Painted locally with Animagine XL 4.0 (CreativeML Open RAIL++-M): a 384×384 transparent upper-body portrait, and front, side and back chibi full-body paintings (no pixel LoRA), cut off their flat background. There are no animation frames, so each sheet row holds one still."
+      },
+      "painted": true
     }
   },
   "groups": {
@@ -787,6 +798,25 @@
           "animations": [
             "idle"
           ]
+        },
+        {
+          "style": "ai",
+          "styleName": {
+            "zh": "AI 手繪",
+            "en": "AI painted"
+          },
+          "primary": false,
+          "painted": true,
+          "files": {
+            "portrait": "chars/jeff/ai/portrait.webp"
+          },
+          "sizes": {
+            "portrait": [
+              384,
+              384
+            ]
+          },
+          "animations": []
         }
       ]
     },
@@ -966,6 +996,25 @@
           "animations": [
             "idle"
           ]
+        },
+        {
+          "style": "ai",
+          "styleName": {
+            "zh": "AI 手繪",
+            "en": "AI painted"
+          },
+          "primary": false,
+          "painted": true,
+          "files": {
+            "portrait": "chars/erin/ai/portrait.webp"
+          },
+          "sizes": {
+            "portrait": [
+              384,
+              384
+            ]
+          },
+          "animations": []
         }
       ]
     },
@@ -1143,6 +1192,25 @@
           "animations": [
             "idle"
           ]
+        },
+        {
+          "style": "ai",
+          "styleName": {
+            "zh": "AI 手繪",
+            "en": "AI painted"
+          },
+          "primary": false,
+          "painted": true,
+          "files": {
+            "portrait": "chars/josh/ai/portrait.webp"
+          },
+          "sizes": {
+            "portrait": [
+              384,
+              384
+            ]
+          },
+          "animations": []
         }
       ]
     },
@@ -1322,6 +1390,25 @@
           "animations": [
             "idle"
           ]
+        },
+        {
+          "style": "ai",
+          "styleName": {
+            "zh": "AI 手繪",
+            "en": "AI painted"
+          },
+          "primary": false,
+          "painted": true,
+          "files": {
+            "portrait": "chars/jasper/ai/portrait.webp"
+          },
+          "sizes": {
+            "portrait": [
+              384,
+              384
+            ]
+          },
+          "animations": []
         }
       ]
     },
@@ -1430,6 +1517,25 @@
             "walk_side",
             "action"
           ]
+        },
+        {
+          "style": "ai",
+          "styleName": {
+            "zh": "AI 手繪",
+            "en": "AI painted"
+          },
+          "primary": false,
+          "painted": true,
+          "files": {
+            "portrait": "chars/guanyu/ai/portrait.webp"
+          },
+          "sizes": {
+            "portrait": [
+              384,
+              384
+            ]
+          },
+          "animations": []
         }
       ]
     },
@@ -1498,6 +1604,25 @@
             "walk",
             "walk_side"
           ]
+        },
+        {
+          "style": "ai",
+          "styleName": {
+            "zh": "AI 手繪",
+            "en": "AI painted"
+          },
+          "primary": false,
+          "painted": true,
+          "files": {
+            "portrait": "chars/chengyuanzhi/ai/portrait.webp"
+          },
+          "sizes": {
+            "portrait": [
+              384,
+              384
+            ]
+          },
+          "animations": []
         }
       ]
     },
@@ -1566,6 +1691,25 @@
             "walk",
             "walk_side"
           ]
+        },
+        {
+          "style": "ai",
+          "styleName": {
+            "zh": "AI 手繪",
+            "en": "AI painted"
+          },
+          "primary": false,
+          "painted": true,
+          "files": {
+            "portrait": "chars/zhangbao/ai/portrait.webp"
+          },
+          "sizes": {
+            "portrait": [
+              384,
+              384
+            ]
+          },
+          "animations": []
         }
       ]
     },
@@ -1634,6 +1778,25 @@
             "walk",
             "walk_side"
           ]
+        },
+        {
+          "style": "ai",
+          "styleName": {
+            "zh": "AI 手繪",
+            "en": "AI painted"
+          },
+          "primary": false,
+          "painted": true,
+          "files": {
+            "portrait": "chars/huaxiong/ai/portrait.webp"
+          },
+          "sizes": {
+            "portrait": [
+              384,
+              384
+            ]
+          },
+          "animations": []
         }
       ]
     },
@@ -1702,6 +1865,25 @@
             "walk",
             "walk_side"
           ]
+        },
+        {
+          "style": "ai",
+          "styleName": {
+            "zh": "AI 手繪",
+            "en": "AI painted"
+          },
+          "primary": false,
+          "painted": true,
+          "files": {
+            "portrait": "chars/jiling/ai/portrait.webp"
+          },
+          "sizes": {
+            "portrait": [
+              384,
+              384
+            ]
+          },
+          "animations": []
         }
       ]
     },
@@ -1770,6 +1952,25 @@
             "walk",
             "walk_side"
           ]
+        },
+        {
+          "style": "ai",
+          "styleName": {
+            "zh": "AI 手繪",
+            "en": "AI painted"
+          },
+          "primary": false,
+          "painted": true,
+          "files": {
+            "portrait": "chars/yanliang/ai/portrait.webp"
+          },
+          "sizes": {
+            "portrait": [
+              384,
+              384
+            ]
+          },
+          "animations": []
         }
       ]
     },
@@ -1838,6 +2039,25 @@
             "walk",
             "walk_side"
           ]
+        },
+        {
+          "style": "ai",
+          "styleName": {
+            "zh": "AI 手繪",
+            "en": "AI painted"
+          },
+          "primary": false,
+          "painted": true,
+          "files": {
+            "portrait": "chars/wenchou/ai/portrait.webp"
+          },
+          "sizes": {
+            "portrait": [
+              384,
+              384
+            ]
+          },
+          "animations": []
         }
       ]
     },
@@ -1906,6 +2126,25 @@
             "walk",
             "walk_side"
           ]
+        },
+        {
+          "style": "ai",
+          "styleName": {
+            "zh": "AI 手繪",
+            "en": "AI painted"
+          },
+          "primary": false,
+          "painted": true,
+          "files": {
+            "portrait": "chars/zhangliao/ai/portrait.webp"
+          },
+          "sizes": {
+            "portrait": [
+              384,
+              384
+            ]
+          },
+          "animations": []
         }
       ]
     },
@@ -1974,6 +2213,25 @@
             "walk",
             "walk_side"
           ]
+        },
+        {
+          "style": "ai",
+          "styleName": {
+            "zh": "AI 手繪",
+            "en": "AI painted"
+          },
+          "primary": false,
+          "painted": true,
+          "files": {
+            "portrait": "chars/xiahoudun/ai/portrait.webp"
+          },
+          "sizes": {
+            "portrait": [
+              384,
+              384
+            ]
+          },
+          "animations": []
         }
       ]
     },
@@ -2042,6 +2300,25 @@
             "walk",
             "walk_side"
           ]
+        },
+        {
+          "style": "ai",
+          "styleName": {
+            "zh": "AI 手繪",
+            "en": "AI painted"
+          },
+          "primary": false,
+          "painted": true,
+          "files": {
+            "portrait": "chars/lubu/ai/portrait.webp"
+          },
+          "sizes": {
+            "portrait": [
+              384,
+              384
+            ]
+          },
+          "animations": []
         }
       ]
     },
@@ -2146,6 +2423,40 @@
             "idle",
             "walk",
             "walk_side"
+          ]
+        },
+        {
+          "style": "ai",
+          "styleName": {
+            "zh": "AI 手繪",
+            "en": "AI painted"
+          },
+          "primary": false,
+          "painted": true,
+          "files": {
+            "portrait": "chars/yirui/ai/portrait.webp",
+            "body": "chars/yirui/ai/body.webp",
+            "front": "chars/yirui/ai/front.webp",
+            "side": "chars/yirui/ai/side.webp",
+            "back": "chars/yirui/ai/back.webp",
+            "sheet": "chars/yirui/ai/sheet.webp",
+            "sheetJson": "chars/yirui/ai/sheet.json"
+          },
+          "sizes": {
+            "portrait": [
+              384,
+              384
+            ],
+            "frame": [
+              160,
+              184
+            ]
+          },
+          "animations": [
+            "idle",
+            "walk",
+            "walk_side",
+            "walk_up"
           ]
         }
       ]
@@ -2252,6 +2563,40 @@
             "walk",
             "walk_side"
           ]
+        },
+        {
+          "style": "ai",
+          "styleName": {
+            "zh": "AI 手繪",
+            "en": "AI painted"
+          },
+          "primary": false,
+          "painted": true,
+          "files": {
+            "portrait": "chars/yishuo/ai/portrait.webp",
+            "body": "chars/yishuo/ai/body.webp",
+            "front": "chars/yishuo/ai/front.webp",
+            "side": "chars/yishuo/ai/side.webp",
+            "back": "chars/yishuo/ai/back.webp",
+            "sheet": "chars/yishuo/ai/sheet.webp",
+            "sheetJson": "chars/yishuo/ai/sheet.json"
+          },
+          "sizes": {
+            "portrait": [
+              384,
+              384
+            ],
+            "frame": [
+              160,
+              184
+            ]
+          },
+          "animations": [
+            "idle",
+            "walk",
+            "walk_side",
+            "walk_up"
+          ]
         }
       ]
     },
@@ -2356,6 +2701,40 @@
             "idle",
             "walk",
             "walk_side"
+          ]
+        },
+        {
+          "style": "ai",
+          "styleName": {
+            "zh": "AI 手繪",
+            "en": "AI painted"
+          },
+          "primary": false,
+          "painted": true,
+          "files": {
+            "portrait": "chars/xiaotian/ai/portrait.webp",
+            "body": "chars/xiaotian/ai/body.webp",
+            "front": "chars/xiaotian/ai/front.webp",
+            "side": "chars/xiaotian/ai/side.webp",
+            "back": "chars/xiaotian/ai/back.webp",
+            "sheet": "chars/xiaotian/ai/sheet.webp",
+            "sheetJson": "chars/xiaotian/ai/sheet.json"
+          },
+          "sizes": {
+            "portrait": [
+              384,
+              384
+            ],
+            "frame": [
+              160,
+              184
+            ]
+          },
+          "animations": [
+            "idle",
+            "walk",
+            "walk_side",
+            "walk_up"
           ]
         }
       ]
@@ -2462,6 +2841,40 @@
             "walk",
             "walk_side"
           ]
+        },
+        {
+          "style": "ai",
+          "styleName": {
+            "zh": "AI 手繪",
+            "en": "AI painted"
+          },
+          "primary": false,
+          "painted": true,
+          "files": {
+            "portrait": "chars/baixian/ai/portrait.webp",
+            "body": "chars/baixian/ai/body.webp",
+            "front": "chars/baixian/ai/front.webp",
+            "side": "chars/baixian/ai/side.webp",
+            "back": "chars/baixian/ai/back.webp",
+            "sheet": "chars/baixian/ai/sheet.webp",
+            "sheetJson": "chars/baixian/ai/sheet.json"
+          },
+          "sizes": {
+            "portrait": [
+              384,
+              384
+            ],
+            "frame": [
+              160,
+              184
+            ]
+          },
+          "animations": [
+            "idle",
+            "walk",
+            "walk_side",
+            "walk_up"
+          ]
         }
       ]
     },
@@ -2566,6 +2979,40 @@
             "idle",
             "walk",
             "walk_side"
+          ]
+        },
+        {
+          "style": "ai",
+          "styleName": {
+            "zh": "AI 手繪",
+            "en": "AI painted"
+          },
+          "primary": false,
+          "painted": true,
+          "files": {
+            "portrait": "chars/liuhanyan/ai/portrait.webp",
+            "body": "chars/liuhanyan/ai/body.webp",
+            "front": "chars/liuhanyan/ai/front.webp",
+            "side": "chars/liuhanyan/ai/side.webp",
+            "back": "chars/liuhanyan/ai/back.webp",
+            "sheet": "chars/liuhanyan/ai/sheet.webp",
+            "sheetJson": "chars/liuhanyan/ai/sheet.json"
+          },
+          "sizes": {
+            "portrait": [
+              384,
+              384
+            ],
+            "frame": [
+              160,
+              184
+            ]
+          },
+          "animations": [
+            "idle",
+            "walk",
+            "walk_side",
+            "walk_up"
           ]
         }
       ]
@@ -2672,6 +3119,40 @@
             "walk",
             "walk_side"
           ]
+        },
+        {
+          "style": "ai",
+          "styleName": {
+            "zh": "AI 手繪",
+            "en": "AI painted"
+          },
+          "primary": false,
+          "painted": true,
+          "files": {
+            "portrait": "chars/kuchan/ai/portrait.webp",
+            "body": "chars/kuchan/ai/body.webp",
+            "front": "chars/kuchan/ai/front.webp",
+            "side": "chars/kuchan/ai/side.webp",
+            "back": "chars/kuchan/ai/back.webp",
+            "sheet": "chars/kuchan/ai/sheet.webp",
+            "sheetJson": "chars/kuchan/ai/sheet.json"
+          },
+          "sizes": {
+            "portrait": [
+              384,
+              384
+            ],
+            "frame": [
+              160,
+              184
+            ]
+          },
+          "animations": [
+            "idle",
+            "walk",
+            "walk_side",
+            "walk_up"
+          ]
         }
       ]
     },
@@ -2776,6 +3257,40 @@
             "idle",
             "walk",
             "walk_side"
+          ]
+        },
+        {
+          "style": "ai",
+          "styleName": {
+            "zh": "AI 手繪",
+            "en": "AI painted"
+          },
+          "primary": false,
+          "painted": true,
+          "files": {
+            "portrait": "chars/heixiong/ai/portrait.webp",
+            "body": "chars/heixiong/ai/body.webp",
+            "front": "chars/heixiong/ai/front.webp",
+            "side": "chars/heixiong/ai/side.webp",
+            "back": "chars/heixiong/ai/back.webp",
+            "sheet": "chars/heixiong/ai/sheet.webp",
+            "sheetJson": "chars/heixiong/ai/sheet.json"
+          },
+          "sizes": {
+            "portrait": [
+              384,
+              384
+            ],
+            "frame": [
+              160,
+              184
+            ]
+          },
+          "animations": [
+            "idle",
+            "walk",
+            "walk_side",
+            "walk_up"
           ]
         }
       ]
@@ -2882,6 +3397,40 @@
             "walk",
             "walk_side"
           ]
+        },
+        {
+          "style": "ai",
+          "styleName": {
+            "zh": "AI 手繪",
+            "en": "AI painted"
+          },
+          "primary": false,
+          "painted": true,
+          "files": {
+            "portrait": "chars/daoba/ai/portrait.webp",
+            "body": "chars/daoba/ai/body.webp",
+            "front": "chars/daoba/ai/front.webp",
+            "side": "chars/daoba/ai/side.webp",
+            "back": "chars/daoba/ai/back.webp",
+            "sheet": "chars/daoba/ai/sheet.webp",
+            "sheetJson": "chars/daoba/ai/sheet.json"
+          },
+          "sizes": {
+            "portrait": [
+              384,
+              384
+            ],
+            "frame": [
+              160,
+              184
+            ]
+          },
+          "animations": [
+            "idle",
+            "walk",
+            "walk_side",
+            "walk_up"
+          ]
         }
       ]
     },
@@ -2986,6 +3535,40 @@
             "idle",
             "walk",
             "walk_side"
+          ]
+        },
+        {
+          "style": "ai",
+          "styleName": {
+            "zh": "AI 手繪",
+            "en": "AI painted"
+          },
+          "primary": false,
+          "painted": true,
+          "files": {
+            "portrait": "chars/shouhou/ai/portrait.webp",
+            "body": "chars/shouhou/ai/body.webp",
+            "front": "chars/shouhou/ai/front.webp",
+            "side": "chars/shouhou/ai/side.webp",
+            "back": "chars/shouhou/ai/back.webp",
+            "sheet": "chars/shouhou/ai/sheet.webp",
+            "sheetJson": "chars/shouhou/ai/sheet.json"
+          },
+          "sizes": {
+            "portrait": [
+              384,
+              384
+            ],
+            "frame": [
+              160,
+              184
+            ]
+          },
+          "animations": [
+            "idle",
+            "walk",
+            "walk_side",
+            "walk_up"
           ]
         }
       ]
@@ -3092,6 +3675,40 @@
             "walk",
             "walk_side"
           ]
+        },
+        {
+          "style": "ai",
+          "styleName": {
+            "zh": "AI 手繪",
+            "en": "AI painted"
+          },
+          "primary": false,
+          "painted": true,
+          "files": {
+            "portrait": "chars/tuqianqiu/ai/portrait.webp",
+            "body": "chars/tuqianqiu/ai/body.webp",
+            "front": "chars/tuqianqiu/ai/front.webp",
+            "side": "chars/tuqianqiu/ai/side.webp",
+            "back": "chars/tuqianqiu/ai/back.webp",
+            "sheet": "chars/tuqianqiu/ai/sheet.webp",
+            "sheetJson": "chars/tuqianqiu/ai/sheet.json"
+          },
+          "sizes": {
+            "portrait": [
+              384,
+              384
+            ],
+            "frame": [
+              160,
+              184
+            ]
+          },
+          "animations": [
+            "idle",
+            "walk",
+            "walk_side",
+            "walk_up"
+          ]
         }
       ]
     },
@@ -3196,6 +3813,40 @@
             "idle",
             "walk",
             "walk_side"
+          ]
+        },
+        {
+          "style": "ai",
+          "styleName": {
+            "zh": "AI 手繪",
+            "en": "AI painted"
+          },
+          "primary": false,
+          "painted": true,
+          "files": {
+            "portrait": "chars/tiewusi/ai/portrait.webp",
+            "body": "chars/tiewusi/ai/body.webp",
+            "front": "chars/tiewusi/ai/front.webp",
+            "side": "chars/tiewusi/ai/side.webp",
+            "back": "chars/tiewusi/ai/back.webp",
+            "sheet": "chars/tiewusi/ai/sheet.webp",
+            "sheetJson": "chars/tiewusi/ai/sheet.json"
+          },
+          "sizes": {
+            "portrait": [
+              384,
+              384
+            ],
+            "frame": [
+              160,
+              184
+            ]
+          },
+          "animations": [
+            "idle",
+            "walk",
+            "walk_side",
+            "walk_up"
           ]
         }
       ]
@@ -3302,6 +3953,40 @@
             "walk",
             "walk_side"
           ]
+        },
+        {
+          "style": "ai",
+          "styleName": {
+            "zh": "AI 手繪",
+            "en": "AI painted"
+          },
+          "primary": false,
+          "painted": true,
+          "files": {
+            "portrait": "chars/qianwanli/ai/portrait.webp",
+            "body": "chars/qianwanli/ai/body.webp",
+            "front": "chars/qianwanli/ai/front.webp",
+            "side": "chars/qianwanli/ai/side.webp",
+            "back": "chars/qianwanli/ai/back.webp",
+            "sheet": "chars/qianwanli/ai/sheet.webp",
+            "sheetJson": "chars/qianwanli/ai/sheet.json"
+          },
+          "sizes": {
+            "portrait": [
+              384,
+              384
+            ],
+            "frame": [
+              160,
+              184
+            ]
+          },
+          "animations": [
+            "idle",
+            "walk",
+            "walk_side",
+            "walk_up"
+          ]
         }
       ]
     },
@@ -3406,6 +4091,40 @@
             "idle",
             "walk",
             "walk_side"
+          ]
+        },
+        {
+          "style": "ai",
+          "styleName": {
+            "zh": "AI 手繪",
+            "en": "AI painted"
+          },
+          "primary": false,
+          "painted": true,
+          "files": {
+            "portrait": "chars/wenruyu/ai/portrait.webp",
+            "body": "chars/wenruyu/ai/body.webp",
+            "front": "chars/wenruyu/ai/front.webp",
+            "side": "chars/wenruyu/ai/side.webp",
+            "back": "chars/wenruyu/ai/back.webp",
+            "sheet": "chars/wenruyu/ai/sheet.webp",
+            "sheetJson": "chars/wenruyu/ai/sheet.json"
+          },
+          "sizes": {
+            "portrait": [
+              384,
+              384
+            ],
+            "frame": [
+              160,
+              184
+            ]
+          },
+          "animations": [
+            "idle",
+            "walk",
+            "walk_side",
+            "walk_up"
           ]
         }
       ]
@@ -3512,6 +4231,25 @@
             "walk",
             "walk_side"
           ]
+        },
+        {
+          "style": "ai",
+          "styleName": {
+            "zh": "AI 手繪",
+            "en": "AI painted"
+          },
+          "primary": false,
+          "painted": true,
+          "files": {
+            "portrait": "chars/xiaolian/ai/portrait.webp"
+          },
+          "sizes": {
+            "portrait": [
+              384,
+              384
+            ]
+          },
+          "animations": []
         }
       ]
     },
@@ -3616,6 +4354,40 @@
             "idle",
             "walk",
             "walk_side"
+          ]
+        },
+        {
+          "style": "ai",
+          "styleName": {
+            "zh": "AI 手繪",
+            "en": "AI painted"
+          },
+          "primary": false,
+          "painted": true,
+          "files": {
+            "portrait": "chars/lihanshan/ai/portrait.webp",
+            "body": "chars/lihanshan/ai/body.webp",
+            "front": "chars/lihanshan/ai/front.webp",
+            "side": "chars/lihanshan/ai/side.webp",
+            "back": "chars/lihanshan/ai/back.webp",
+            "sheet": "chars/lihanshan/ai/sheet.webp",
+            "sheetJson": "chars/lihanshan/ai/sheet.json"
+          },
+          "sizes": {
+            "portrait": [
+              384,
+              384
+            ],
+            "frame": [
+              160,
+              184
+            ]
+          },
+          "animations": [
+            "idle",
+            "walk",
+            "walk_side",
+            "walk_up"
           ]
         }
       ]
@@ -3722,6 +4494,40 @@
             "walk",
             "walk_side"
           ]
+        },
+        {
+          "style": "ai",
+          "styleName": {
+            "zh": "AI 手繪",
+            "en": "AI painted"
+          },
+          "primary": false,
+          "painted": true,
+          "files": {
+            "portrait": "chars/yuweng/ai/portrait.webp",
+            "body": "chars/yuweng/ai/body.webp",
+            "front": "chars/yuweng/ai/front.webp",
+            "side": "chars/yuweng/ai/side.webp",
+            "back": "chars/yuweng/ai/back.webp",
+            "sheet": "chars/yuweng/ai/sheet.webp",
+            "sheetJson": "chars/yuweng/ai/sheet.json"
+          },
+          "sizes": {
+            "portrait": [
+              384,
+              384
+            ],
+            "frame": [
+              160,
+              184
+            ]
+          },
+          "animations": [
+            "idle",
+            "walk",
+            "walk_side",
+            "walk_up"
+          ]
         }
       ]
     },
@@ -3826,6 +4632,40 @@
             "idle",
             "walk",
             "walk_side"
+          ]
+        },
+        {
+          "style": "ai",
+          "styleName": {
+            "zh": "AI 手繪",
+            "en": "AI painted"
+          },
+          "primary": false,
+          "painted": true,
+          "files": {
+            "portrait": "chars/guimian/ai/portrait.webp",
+            "body": "chars/guimian/ai/body.webp",
+            "front": "chars/guimian/ai/front.webp",
+            "side": "chars/guimian/ai/side.webp",
+            "back": "chars/guimian/ai/back.webp",
+            "sheet": "chars/guimian/ai/sheet.webp",
+            "sheetJson": "chars/guimian/ai/sheet.json"
+          },
+          "sizes": {
+            "portrait": [
+              384,
+              384
+            ],
+            "frame": [
+              160,
+              184
+            ]
+          },
+          "animations": [
+            "idle",
+            "walk",
+            "walk_side",
+            "walk_up"
           ]
         }
       ]
@@ -3932,6 +4772,40 @@
             "walk",
             "walk_side"
           ]
+        },
+        {
+          "style": "ai",
+          "styleName": {
+            "zh": "AI 手繪",
+            "en": "AI painted"
+          },
+          "primary": false,
+          "painted": true,
+          "files": {
+            "portrait": "chars/masked/ai/portrait.webp",
+            "body": "chars/masked/ai/body.webp",
+            "front": "chars/masked/ai/front.webp",
+            "side": "chars/masked/ai/side.webp",
+            "back": "chars/masked/ai/back.webp",
+            "sheet": "chars/masked/ai/sheet.webp",
+            "sheetJson": "chars/masked/ai/sheet.json"
+          },
+          "sizes": {
+            "portrait": [
+              384,
+              384
+            ],
+            "frame": [
+              160,
+              184
+            ]
+          },
+          "animations": [
+            "idle",
+            "walk",
+            "walk_side",
+            "walk_up"
+          ]
         }
       ]
     },
@@ -3998,6 +4872,25 @@
           "animations": [
             "move"
           ]
+        },
+        {
+          "style": "ai",
+          "styleName": {
+            "zh": "AI 手繪",
+            "en": "AI painted"
+          },
+          "primary": false,
+          "painted": true,
+          "files": {
+            "portrait": "chars/ape/ai/portrait.webp"
+          },
+          "sizes": {
+            "portrait": [
+              384,
+              384
+            ]
+          },
+          "animations": []
         }
       ]
     },
@@ -4064,6 +4957,25 @@
           "animations": [
             "move"
           ]
+        },
+        {
+          "style": "ai",
+          "styleName": {
+            "zh": "AI 手繪",
+            "en": "AI painted"
+          },
+          "primary": false,
+          "painted": true,
+          "files": {
+            "portrait": "chars/tiger/ai/portrait.webp"
+          },
+          "sizes": {
+            "portrait": [
+              384,
+              384
+            ]
+          },
+          "animations": []
         }
       ]
     },
@@ -4130,6 +5042,25 @@
           "animations": [
             "move"
           ]
+        },
+        {
+          "style": "ai",
+          "styleName": {
+            "zh": "AI 手繪",
+            "en": "AI painted"
+          },
+          "primary": false,
+          "painted": true,
+          "files": {
+            "portrait": "chars/lion/ai/portrait.webp"
+          },
+          "sizes": {
+            "portrait": [
+              384,
+              384
+            ]
+          },
+          "animations": []
         }
       ]
     },
@@ -4196,6 +5127,25 @@
           "animations": [
             "move"
           ]
+        },
+        {
+          "style": "ai",
+          "styleName": {
+            "zh": "AI 手繪",
+            "en": "AI painted"
+          },
+          "primary": false,
+          "painted": true,
+          "files": {
+            "portrait": "chars/jiangshi/ai/portrait.webp"
+          },
+          "sizes": {
+            "portrait": [
+              384,
+              384
+            ]
+          },
+          "animations": []
         }
       ]
     },
@@ -4262,6 +5212,25 @@
           "animations": [
             "move"
           ]
+        },
+        {
+          "style": "ai",
+          "styleName": {
+            "zh": "AI 手繪",
+            "en": "AI painted"
+          },
+          "primary": false,
+          "painted": true,
+          "files": {
+            "portrait": "chars/shanxiao/ai/portrait.webp"
+          },
+          "sizes": {
+            "portrait": [
+              384,
+              384
+            ]
+          },
+          "animations": []
         }
       ]
     },
@@ -4328,6 +5297,25 @@
           "animations": [
             "move"
           ]
+        },
+        {
+          "style": "ai",
+          "styleName": {
+            "zh": "AI 手繪",
+            "en": "AI painted"
+          },
+          "primary": false,
+          "painted": true,
+          "files": {
+            "portrait": "chars/fox/ai/portrait.webp"
+          },
+          "sizes": {
+            "portrait": [
+              384,
+              384
+            ]
+          },
+          "animations": []
         }
       ]
     },
@@ -4394,6 +5382,25 @@
           "animations": [
             "move"
           ]
+        },
+        {
+          "style": "ai",
+          "styleName": {
+            "zh": "AI 手繪",
+            "en": "AI painted"
+          },
+          "primary": false,
+          "painted": true,
+          "files": {
+            "portrait": "chars/jiao/ai/portrait.webp"
+          },
+          "sizes": {
+            "portrait": [
+              384,
+              384
+            ]
+          },
+          "animations": []
         }
       ]
     },
@@ -4460,6 +5467,25 @@
           "animations": [
             "move"
           ]
+        },
+        {
+          "style": "ai",
+          "styleName": {
+            "zh": "AI 手繪",
+            "en": "AI painted"
+          },
+          "primary": false,
+          "painted": true,
+          "files": {
+            "portrait": "chars/crow/ai/portrait.webp"
+          },
+          "sizes": {
+            "portrait": [
+              384,
+              384
+            ]
+          },
+          "animations": []
         }
       ]
     },
@@ -4526,6 +5552,25 @@
           "animations": [
             "move"
           ]
+        },
+        {
+          "style": "ai",
+          "styleName": {
+            "zh": "AI 手繪",
+            "en": "AI painted"
+          },
+          "primary": false,
+          "painted": true,
+          "files": {
+            "portrait": "chars/toad/ai/portrait.webp"
+          },
+          "sizes": {
+            "portrait": [
+              384,
+              384
+            ]
+          },
+          "animations": []
         }
       ]
     },
@@ -4593,6 +5638,40 @@
           },
           "animations": [
             "move"
+          ]
+        },
+        {
+          "style": "ai",
+          "styleName": {
+            "zh": "AI 手繪",
+            "en": "AI painted"
+          },
+          "primary": false,
+          "painted": true,
+          "files": {
+            "portrait": "chars/greywolf/ai/portrait.webp",
+            "body": "chars/greywolf/ai/body.webp",
+            "front": "chars/greywolf/ai/front.webp",
+            "side": "chars/greywolf/ai/side.webp",
+            "back": "chars/greywolf/ai/back.webp",
+            "sheet": "chars/greywolf/ai/sheet.webp",
+            "sheetJson": "chars/greywolf/ai/sheet.json"
+          },
+          "sizes": {
+            "portrait": [
+              384,
+              384
+            ],
+            "frame": [
+              160,
+              184
+            ]
+          },
+          "animations": [
+            "idle",
+            "walk",
+            "walk_side",
+            "walk_up"
           ]
         }
       ]
@@ -4662,6 +5741,40 @@
           "animations": [
             "move"
           ]
+        },
+        {
+          "style": "ai",
+          "styleName": {
+            "zh": "AI 手繪",
+            "en": "AI painted"
+          },
+          "primary": false,
+          "painted": true,
+          "files": {
+            "portrait": "chars/wildboar/ai/portrait.webp",
+            "body": "chars/wildboar/ai/body.webp",
+            "front": "chars/wildboar/ai/front.webp",
+            "side": "chars/wildboar/ai/side.webp",
+            "back": "chars/wildboar/ai/back.webp",
+            "sheet": "chars/wildboar/ai/sheet.webp",
+            "sheetJson": "chars/wildboar/ai/sheet.json"
+          },
+          "sizes": {
+            "portrait": [
+              384,
+              384
+            ],
+            "frame": [
+              160,
+              184
+            ]
+          },
+          "animations": [
+            "idle",
+            "walk",
+            "walk_side",
+            "walk_up"
+          ]
         }
       ]
     },
@@ -4729,6 +5842,40 @@
           },
           "animations": [
             "move"
+          ]
+        },
+        {
+          "style": "ai",
+          "styleName": {
+            "zh": "AI 手繪",
+            "en": "AI painted"
+          },
+          "primary": false,
+          "painted": true,
+          "files": {
+            "portrait": "chars/bambooviper/ai/portrait.webp",
+            "body": "chars/bambooviper/ai/body.webp",
+            "front": "chars/bambooviper/ai/front.webp",
+            "side": "chars/bambooviper/ai/side.webp",
+            "back": "chars/bambooviper/ai/back.webp",
+            "sheet": "chars/bambooviper/ai/sheet.webp",
+            "sheetJson": "chars/bambooviper/ai/sheet.json"
+          },
+          "sizes": {
+            "portrait": [
+              384,
+              384
+            ],
+            "frame": [
+              160,
+              184
+            ]
+          },
+          "animations": [
+            "idle",
+            "walk",
+            "walk_side",
+            "walk_up"
           ]
         }
       ]
@@ -4798,6 +5945,40 @@
           "animations": [
             "move"
           ]
+        },
+        {
+          "style": "ai",
+          "styleName": {
+            "zh": "AI 手繪",
+            "en": "AI painted"
+          },
+          "primary": false,
+          "painted": true,
+          "files": {
+            "portrait": "chars/cavebat/ai/portrait.webp",
+            "body": "chars/cavebat/ai/body.webp",
+            "front": "chars/cavebat/ai/front.webp",
+            "side": "chars/cavebat/ai/side.webp",
+            "back": "chars/cavebat/ai/back.webp",
+            "sheet": "chars/cavebat/ai/sheet.webp",
+            "sheetJson": "chars/cavebat/ai/sheet.json"
+          },
+          "sizes": {
+            "portrait": [
+              384,
+              384
+            ],
+            "frame": [
+              160,
+              184
+            ]
+          },
+          "animations": [
+            "idle",
+            "walk",
+            "walk_side",
+            "walk_up"
+          ]
         }
       ]
     },
@@ -4865,6 +6046,40 @@
           },
           "animations": [
             "move"
+          ]
+        },
+        {
+          "style": "ai",
+          "styleName": {
+            "zh": "AI 手繪",
+            "en": "AI painted"
+          },
+          "primary": false,
+          "painted": true,
+          "files": {
+            "portrait": "chars/rivercrab/ai/portrait.webp",
+            "body": "chars/rivercrab/ai/body.webp",
+            "front": "chars/rivercrab/ai/front.webp",
+            "side": "chars/rivercrab/ai/side.webp",
+            "back": "chars/rivercrab/ai/back.webp",
+            "sheet": "chars/rivercrab/ai/sheet.webp",
+            "sheetJson": "chars/rivercrab/ai/sheet.json"
+          },
+          "sizes": {
+            "portrait": [
+              384,
+              384
+            ],
+            "frame": [
+              160,
+              184
+            ]
+          },
+          "animations": [
+            "idle",
+            "walk",
+            "walk_side",
+            "walk_up"
           ]
         }
       ]
@@ -4934,6 +6149,40 @@
           "animations": [
             "move"
           ]
+        },
+        {
+          "style": "ai",
+          "styleName": {
+            "zh": "AI 手繪",
+            "en": "AI painted"
+          },
+          "primary": false,
+          "painted": true,
+          "files": {
+            "portrait": "chars/mountainmonkey/ai/portrait.webp",
+            "body": "chars/mountainmonkey/ai/body.webp",
+            "front": "chars/mountainmonkey/ai/front.webp",
+            "side": "chars/mountainmonkey/ai/side.webp",
+            "back": "chars/mountainmonkey/ai/back.webp",
+            "sheet": "chars/mountainmonkey/ai/sheet.webp",
+            "sheetJson": "chars/mountainmonkey/ai/sheet.json"
+          },
+          "sizes": {
+            "portrait": [
+              384,
+              384
+            ],
+            "frame": [
+              160,
+              184
+            ]
+          },
+          "animations": [
+            "idle",
+            "walk",
+            "walk_side",
+            "walk_up"
+          ]
         }
       ]
     },
@@ -5001,6 +6250,40 @@
           },
           "animations": [
             "move"
+          ]
+        },
+        {
+          "style": "ai",
+          "styleName": {
+            "zh": "AI 手繪",
+            "en": "AI painted"
+          },
+          "primary": false,
+          "painted": true,
+          "files": {
+            "portrait": "chars/wisp/ai/portrait.webp",
+            "body": "chars/wisp/ai/body.webp",
+            "front": "chars/wisp/ai/front.webp",
+            "side": "chars/wisp/ai/side.webp",
+            "back": "chars/wisp/ai/back.webp",
+            "sheet": "chars/wisp/ai/sheet.webp",
+            "sheetJson": "chars/wisp/ai/sheet.json"
+          },
+          "sizes": {
+            "portrait": [
+              384,
+              384
+            ],
+            "frame": [
+              160,
+              184
+            ]
+          },
+          "animations": [
+            "idle",
+            "walk",
+            "walk_side",
+            "walk_up"
           ]
         }
       ]
@@ -5070,6 +6353,40 @@
           "animations": [
             "move"
           ]
+        },
+        {
+          "style": "ai",
+          "styleName": {
+            "zh": "AI 手繪",
+            "en": "AI painted"
+          },
+          "primary": false,
+          "painted": true,
+          "files": {
+            "portrait": "chars/dummy/ai/portrait.webp",
+            "body": "chars/dummy/ai/body.webp",
+            "front": "chars/dummy/ai/front.webp",
+            "side": "chars/dummy/ai/side.webp",
+            "back": "chars/dummy/ai/back.webp",
+            "sheet": "chars/dummy/ai/sheet.webp",
+            "sheetJson": "chars/dummy/ai/sheet.json"
+          },
+          "sizes": {
+            "portrait": [
+              384,
+              384
+            ],
+            "frame": [
+              160,
+              184
+            ]
+          },
+          "animations": [
+            "idle",
+            "walk",
+            "walk_side",
+            "walk_up"
+          ]
         }
       ]
     },
@@ -5137,6 +6454,40 @@
           },
           "animations": [
             "move"
+          ]
+        },
+        {
+          "style": "ai",
+          "styleName": {
+            "zh": "AI 手繪",
+            "en": "AI painted"
+          },
+          "primary": false,
+          "painted": true,
+          "files": {
+            "portrait": "chars/lackey/ai/portrait.webp",
+            "body": "chars/lackey/ai/body.webp",
+            "front": "chars/lackey/ai/front.webp",
+            "side": "chars/lackey/ai/side.webp",
+            "back": "chars/lackey/ai/back.webp",
+            "sheet": "chars/lackey/ai/sheet.webp",
+            "sheetJson": "chars/lackey/ai/sheet.json"
+          },
+          "sizes": {
+            "portrait": [
+              384,
+              384
+            ],
+            "frame": [
+              160,
+              184
+            ]
+          },
+          "animations": [
+            "idle",
+            "walk",
+            "walk_side",
+            "walk_up"
           ]
         }
       ]
@@ -5206,6 +6557,40 @@
           "animations": [
             "move"
           ]
+        },
+        {
+          "style": "ai",
+          "styleName": {
+            "zh": "AI 手繪",
+            "en": "AI painted"
+          },
+          "primary": false,
+          "painted": true,
+          "files": {
+            "portrait": "chars/redsnake/ai/portrait.webp",
+            "body": "chars/redsnake/ai/body.webp",
+            "front": "chars/redsnake/ai/front.webp",
+            "side": "chars/redsnake/ai/side.webp",
+            "back": "chars/redsnake/ai/back.webp",
+            "sheet": "chars/redsnake/ai/sheet.webp",
+            "sheetJson": "chars/redsnake/ai/sheet.json"
+          },
+          "sizes": {
+            "portrait": [
+              384,
+              384
+            ],
+            "frame": [
+              160,
+              184
+            ]
+          },
+          "animations": [
+            "idle",
+            "walk",
+            "walk_side",
+            "walk_up"
+          ]
         }
       ]
     },
@@ -5273,6 +6658,40 @@
           },
           "animations": [
             "move"
+          ]
+        },
+        {
+          "style": "ai",
+          "styleName": {
+            "zh": "AI 手繪",
+            "en": "AI painted"
+          },
+          "primary": false,
+          "painted": true,
+          "files": {
+            "portrait": "chars/tigerhornet/ai/portrait.webp",
+            "body": "chars/tigerhornet/ai/body.webp",
+            "front": "chars/tigerhornet/ai/front.webp",
+            "side": "chars/tigerhornet/ai/side.webp",
+            "back": "chars/tigerhornet/ai/back.webp",
+            "sheet": "chars/tigerhornet/ai/sheet.webp",
+            "sheetJson": "chars/tigerhornet/ai/sheet.json"
+          },
+          "sizes": {
+            "portrait": [
+              384,
+              384
+            ],
+            "frame": [
+              160,
+              184
+            ]
+          },
+          "animations": [
+            "idle",
+            "walk",
+            "walk_side",
+            "walk_up"
           ]
         }
       ]
@@ -5342,6 +6761,40 @@
           "animations": [
             "move"
           ]
+        },
+        {
+          "style": "ai",
+          "styleName": {
+            "zh": "AI 手繪",
+            "en": "AI painted"
+          },
+          "primary": false,
+          "painted": true,
+          "files": {
+            "portrait": "chars/centipede/ai/portrait.webp",
+            "body": "chars/centipede/ai/body.webp",
+            "front": "chars/centipede/ai/front.webp",
+            "side": "chars/centipede/ai/side.webp",
+            "back": "chars/centipede/ai/back.webp",
+            "sheet": "chars/centipede/ai/sheet.webp",
+            "sheetJson": "chars/centipede/ai/sheet.json"
+          },
+          "sizes": {
+            "portrait": [
+              384,
+              384
+            ],
+            "frame": [
+              160,
+              184
+            ]
+          },
+          "animations": [
+            "idle",
+            "walk",
+            "walk_side",
+            "walk_up"
+          ]
         }
       ]
     },
@@ -5409,6 +6862,40 @@
           },
           "animations": [
             "move"
+          ]
+        },
+        {
+          "style": "ai",
+          "styleName": {
+            "zh": "AI 手繪",
+            "en": "AI painted"
+          },
+          "primary": false,
+          "painted": true,
+          "files": {
+            "portrait": "chars/sandscorpion/ai/portrait.webp",
+            "body": "chars/sandscorpion/ai/body.webp",
+            "front": "chars/sandscorpion/ai/front.webp",
+            "side": "chars/sandscorpion/ai/side.webp",
+            "back": "chars/sandscorpion/ai/back.webp",
+            "sheet": "chars/sandscorpion/ai/sheet.webp",
+            "sheetJson": "chars/sandscorpion/ai/sheet.json"
+          },
+          "sizes": {
+            "portrait": [
+              384,
+              384
+            ],
+            "frame": [
+              160,
+              184
+            ]
+          },
+          "animations": [
+            "idle",
+            "walk",
+            "walk_side",
+            "walk_up"
           ]
         }
       ]
@@ -5478,6 +6965,40 @@
           "animations": [
             "move"
           ]
+        },
+        {
+          "style": "ai",
+          "styleName": {
+            "zh": "AI 手繪",
+            "en": "AI painted"
+          },
+          "primary": false,
+          "painted": true,
+          "files": {
+            "portrait": "chars/treesprite/ai/portrait.webp",
+            "body": "chars/treesprite/ai/body.webp",
+            "front": "chars/treesprite/ai/front.webp",
+            "side": "chars/treesprite/ai/side.webp",
+            "back": "chars/treesprite/ai/back.webp",
+            "sheet": "chars/treesprite/ai/sheet.webp",
+            "sheetJson": "chars/treesprite/ai/sheet.json"
+          },
+          "sizes": {
+            "portrait": [
+              384,
+              384
+            ],
+            "frame": [
+              160,
+              184
+            ]
+          },
+          "animations": [
+            "idle",
+            "walk",
+            "walk_side",
+            "walk_up"
+          ]
         }
       ]
     },
@@ -5545,6 +7066,40 @@
           },
           "animations": [
             "move"
+          ]
+        },
+        {
+          "style": "ai",
+          "styleName": {
+            "zh": "AI 手繪",
+            "en": "AI painted"
+          },
+          "primary": false,
+          "painted": true,
+          "files": {
+            "portrait": "chars/toadstool/ai/portrait.webp",
+            "body": "chars/toadstool/ai/body.webp",
+            "front": "chars/toadstool/ai/front.webp",
+            "side": "chars/toadstool/ai/side.webp",
+            "back": "chars/toadstool/ai/back.webp",
+            "sheet": "chars/toadstool/ai/sheet.webp",
+            "sheetJson": "chars/toadstool/ai/sheet.json"
+          },
+          "sizes": {
+            "portrait": [
+              384,
+              384
+            ],
+            "frame": [
+              160,
+              184
+            ]
+          },
+          "animations": [
+            "idle",
+            "walk",
+            "walk_side",
+            "walk_up"
           ]
         }
       ]
@@ -5614,6 +7169,40 @@
           "animations": [
             "move"
           ]
+        },
+        {
+          "style": "ai",
+          "styleName": {
+            "zh": "AI 手繪",
+            "en": "AI painted"
+          },
+          "primary": false,
+          "painted": true,
+          "files": {
+            "portrait": "chars/littlejiangshi/ai/portrait.webp",
+            "body": "chars/littlejiangshi/ai/body.webp",
+            "front": "chars/littlejiangshi/ai/front.webp",
+            "side": "chars/littlejiangshi/ai/side.webp",
+            "back": "chars/littlejiangshi/ai/back.webp",
+            "sheet": "chars/littlejiangshi/ai/sheet.webp",
+            "sheetJson": "chars/littlejiangshi/ai/sheet.json"
+          },
+          "sizes": {
+            "portrait": [
+              384,
+              384
+            ],
+            "frame": [
+              160,
+              184
+            ]
+          },
+          "animations": [
+            "idle",
+            "walk",
+            "walk_side",
+            "walk_up"
+          ]
         }
       ]
     },
@@ -5681,6 +7270,40 @@
           },
           "animations": [
             "move"
+          ]
+        },
+        {
+          "style": "ai",
+          "styleName": {
+            "zh": "AI 手繪",
+            "en": "AI painted"
+          },
+          "primary": false,
+          "painted": true,
+          "files": {
+            "portrait": "chars/windsprite/ai/portrait.webp",
+            "body": "chars/windsprite/ai/body.webp",
+            "front": "chars/windsprite/ai/front.webp",
+            "side": "chars/windsprite/ai/side.webp",
+            "back": "chars/windsprite/ai/back.webp",
+            "sheet": "chars/windsprite/ai/sheet.webp",
+            "sheetJson": "chars/windsprite/ai/sheet.json"
+          },
+          "sizes": {
+            "portrait": [
+              384,
+              384
+            ],
+            "frame": [
+              160,
+              184
+            ]
+          },
+          "animations": [
+            "idle",
+            "walk",
+            "walk_side",
+            "walk_up"
           ]
         }
       ]
@@ -5750,6 +7373,40 @@
           "animations": [
             "move"
           ]
+        },
+        {
+          "style": "ai",
+          "styleName": {
+            "zh": "AI 手繪",
+            "en": "AI painted"
+          },
+          "primary": false,
+          "painted": true,
+          "files": {
+            "portrait": "chars/stonetoad/ai/portrait.webp",
+            "body": "chars/stonetoad/ai/body.webp",
+            "front": "chars/stonetoad/ai/front.webp",
+            "side": "chars/stonetoad/ai/side.webp",
+            "back": "chars/stonetoad/ai/back.webp",
+            "sheet": "chars/stonetoad/ai/sheet.webp",
+            "sheetJson": "chars/stonetoad/ai/sheet.json"
+          },
+          "sizes": {
+            "portrait": [
+              384,
+              384
+            ],
+            "frame": [
+              160,
+              184
+            ]
+          },
+          "animations": [
+            "idle",
+            "walk",
+            "walk_side",
+            "walk_up"
+          ]
         }
       ]
     },
@@ -5817,6 +7474,40 @@
           },
           "animations": [
             "move"
+          ]
+        },
+        {
+          "style": "ai",
+          "styleName": {
+            "zh": "AI 手繪",
+            "en": "AI painted"
+          },
+          "primary": false,
+          "painted": true,
+          "files": {
+            "portrait": "chars/cudgeler/ai/portrait.webp",
+            "body": "chars/cudgeler/ai/body.webp",
+            "front": "chars/cudgeler/ai/front.webp",
+            "side": "chars/cudgeler/ai/side.webp",
+            "back": "chars/cudgeler/ai/back.webp",
+            "sheet": "chars/cudgeler/ai/sheet.webp",
+            "sheetJson": "chars/cudgeler/ai/sheet.json"
+          },
+          "sizes": {
+            "portrait": [
+              384,
+              384
+            ],
+            "frame": [
+              160,
+              184
+            ]
+          },
+          "animations": [
+            "idle",
+            "walk",
+            "walk_side",
+            "walk_up"
           ]
         }
       ]
@@ -5886,6 +7577,40 @@
           "animations": [
             "move"
           ]
+        },
+        {
+          "style": "ai",
+          "styleName": {
+            "zh": "AI 手繪",
+            "en": "AI painted"
+          },
+          "primary": false,
+          "painted": true,
+          "files": {
+            "portrait": "chars/archer/ai/portrait.webp",
+            "body": "chars/archer/ai/body.webp",
+            "front": "chars/archer/ai/front.webp",
+            "side": "chars/archer/ai/side.webp",
+            "back": "chars/archer/ai/back.webp",
+            "sheet": "chars/archer/ai/sheet.webp",
+            "sheetJson": "chars/archer/ai/sheet.json"
+          },
+          "sizes": {
+            "portrait": [
+              384,
+              384
+            ],
+            "frame": [
+              160,
+              184
+            ]
+          },
+          "animations": [
+            "idle",
+            "walk",
+            "walk_side",
+            "walk_up"
+          ]
         }
       ]
     },
@@ -5953,6 +7678,40 @@
           },
           "animations": [
             "move"
+          ]
+        },
+        {
+          "style": "ai",
+          "styleName": {
+            "zh": "AI 手繪",
+            "en": "AI painted"
+          },
+          "primary": false,
+          "painted": true,
+          "files": {
+            "portrait": "chars/roguemonk/ai/portrait.webp",
+            "body": "chars/roguemonk/ai/body.webp",
+            "front": "chars/roguemonk/ai/front.webp",
+            "side": "chars/roguemonk/ai/side.webp",
+            "back": "chars/roguemonk/ai/back.webp",
+            "sheet": "chars/roguemonk/ai/sheet.webp",
+            "sheetJson": "chars/roguemonk/ai/sheet.json"
+          },
+          "sizes": {
+            "portrait": [
+              384,
+              384
+            ],
+            "frame": [
+              160,
+              184
+            ]
+          },
+          "animations": [
+            "idle",
+            "walk",
+            "walk_side",
+            "walk_up"
           ]
         }
       ]
@@ -6022,6 +7781,40 @@
           "animations": [
             "move"
           ]
+        },
+        {
+          "style": "ai",
+          "styleName": {
+            "zh": "AI 手繪",
+            "en": "AI painted"
+          },
+          "primary": false,
+          "painted": true,
+          "files": {
+            "portrait": "chars/bloodwolf/ai/portrait.webp",
+            "body": "chars/bloodwolf/ai/body.webp",
+            "front": "chars/bloodwolf/ai/front.webp",
+            "side": "chars/bloodwolf/ai/side.webp",
+            "back": "chars/bloodwolf/ai/back.webp",
+            "sheet": "chars/bloodwolf/ai/sheet.webp",
+            "sheetJson": "chars/bloodwolf/ai/sheet.json"
+          },
+          "sizes": {
+            "portrait": [
+              384,
+              384
+            ],
+            "frame": [
+              160,
+              184
+            ]
+          },
+          "animations": [
+            "idle",
+            "walk",
+            "walk_side",
+            "walk_up"
+          ]
         }
       ]
     },
@@ -6089,6 +7882,40 @@
           },
           "animations": [
             "move"
+          ]
+        },
+        {
+          "style": "ai",
+          "styleName": {
+            "zh": "AI 手繪",
+            "en": "AI painted"
+          },
+          "primary": false,
+          "painted": true,
+          "files": {
+            "portrait": "chars/ironboar/ai/portrait.webp",
+            "body": "chars/ironboar/ai/body.webp",
+            "front": "chars/ironboar/ai/front.webp",
+            "side": "chars/ironboar/ai/side.webp",
+            "back": "chars/ironboar/ai/back.webp",
+            "sheet": "chars/ironboar/ai/sheet.webp",
+            "sheetJson": "chars/ironboar/ai/sheet.json"
+          },
+          "sizes": {
+            "portrait": [
+              384,
+              384
+            ],
+            "frame": [
+              160,
+              184
+            ]
+          },
+          "animations": [
+            "idle",
+            "walk",
+            "walk_side",
+            "walk_up"
           ]
         }
       ]
@@ -6158,6 +7985,40 @@
           "animations": [
             "move"
           ]
+        },
+        {
+          "style": "ai",
+          "styleName": {
+            "zh": "AI 手繪",
+            "en": "AI painted"
+          },
+          "primary": false,
+          "painted": true,
+          "files": {
+            "portrait": "chars/bloodbat/ai/portrait.webp",
+            "body": "chars/bloodbat/ai/body.webp",
+            "front": "chars/bloodbat/ai/front.webp",
+            "side": "chars/bloodbat/ai/side.webp",
+            "back": "chars/bloodbat/ai/back.webp",
+            "sheet": "chars/bloodbat/ai/sheet.webp",
+            "sheetJson": "chars/bloodbat/ai/sheet.json"
+          },
+          "sizes": {
+            "portrait": [
+              384,
+              384
+            ],
+            "frame": [
+              160,
+              184
+            ]
+          },
+          "animations": [
+            "idle",
+            "walk",
+            "walk_side",
+            "walk_up"
+          ]
         }
       ]
     },
@@ -6225,6 +8086,40 @@
           },
           "animations": [
             "move"
+          ]
+        },
+        {
+          "style": "ai",
+          "styleName": {
+            "zh": "AI 手繪",
+            "en": "AI painted"
+          },
+          "primary": false,
+          "painted": true,
+          "files": {
+            "portrait": "chars/goldmonkey/ai/portrait.webp",
+            "body": "chars/goldmonkey/ai/body.webp",
+            "front": "chars/goldmonkey/ai/front.webp",
+            "side": "chars/goldmonkey/ai/side.webp",
+            "back": "chars/goldmonkey/ai/back.webp",
+            "sheet": "chars/goldmonkey/ai/sheet.webp",
+            "sheetJson": "chars/goldmonkey/ai/sheet.json"
+          },
+          "sizes": {
+            "portrait": [
+              384,
+              384
+            ],
+            "frame": [
+              160,
+              184
+            ]
+          },
+          "animations": [
+            "idle",
+            "walk",
+            "walk_side",
+            "walk_up"
           ]
         }
       ]
@@ -6294,6 +8189,40 @@
           "animations": [
             "move"
           ]
+        },
+        {
+          "style": "ai",
+          "styleName": {
+            "zh": "AI 手繪",
+            "en": "AI painted"
+          },
+          "primary": false,
+          "painted": true,
+          "files": {
+            "portrait": "chars/papereffigy/ai/portrait.webp",
+            "body": "chars/papereffigy/ai/body.webp",
+            "front": "chars/papereffigy/ai/front.webp",
+            "side": "chars/papereffigy/ai/side.webp",
+            "back": "chars/papereffigy/ai/back.webp",
+            "sheet": "chars/papereffigy/ai/sheet.webp",
+            "sheetJson": "chars/papereffigy/ai/sheet.json"
+          },
+          "sizes": {
+            "portrait": [
+              384,
+              384
+            ],
+            "frame": [
+              160,
+              184
+            ]
+          },
+          "animations": [
+            "idle",
+            "walk",
+            "walk_side",
+            "walk_up"
+          ]
         }
       ]
     },
@@ -6361,6 +8290,40 @@
           },
           "animations": [
             "move"
+          ]
+        },
+        {
+          "style": "ai",
+          "styleName": {
+            "zh": "AI 手繪",
+            "en": "AI painted"
+          },
+          "primary": false,
+          "painted": true,
+          "files": {
+            "portrait": "chars/inkspirit/ai/portrait.webp",
+            "body": "chars/inkspirit/ai/body.webp",
+            "front": "chars/inkspirit/ai/front.webp",
+            "side": "chars/inkspirit/ai/side.webp",
+            "back": "chars/inkspirit/ai/back.webp",
+            "sheet": "chars/inkspirit/ai/sheet.webp",
+            "sheetJson": "chars/inkspirit/ai/sheet.json"
+          },
+          "sizes": {
+            "portrait": [
+              384,
+              384
+            ],
+            "frame": [
+              160,
+              184
+            ]
+          },
+          "animations": [
+            "idle",
+            "walk",
+            "walk_side",
+            "walk_up"
           ]
         }
       ]
@@ -6430,6 +8393,40 @@
           "animations": [
             "move"
           ]
+        },
+        {
+          "style": "ai",
+          "styleName": {
+            "zh": "AI 手繪",
+            "en": "AI painted"
+          },
+          "primary": false,
+          "painted": true,
+          "files": {
+            "portrait": "chars/skeleton/ai/portrait.webp",
+            "body": "chars/skeleton/ai/body.webp",
+            "front": "chars/skeleton/ai/front.webp",
+            "side": "chars/skeleton/ai/side.webp",
+            "back": "chars/skeleton/ai/back.webp",
+            "sheet": "chars/skeleton/ai/sheet.webp",
+            "sheetJson": "chars/skeleton/ai/sheet.json"
+          },
+          "sizes": {
+            "portrait": [
+              384,
+              384
+            ],
+            "frame": [
+              160,
+              184
+            ]
+          },
+          "animations": [
+            "idle",
+            "walk",
+            "walk_side",
+            "walk_up"
+          ]
         }
       ]
     },
@@ -6497,6 +8494,40 @@
           },
           "animations": [
             "move"
+          ]
+        },
+        {
+          "style": "ai",
+          "styleName": {
+            "zh": "AI 手繪",
+            "en": "AI painted"
+          },
+          "primary": false,
+          "painted": true,
+          "files": {
+            "portrait": "chars/drowned/ai/portrait.webp",
+            "body": "chars/drowned/ai/body.webp",
+            "front": "chars/drowned/ai/front.webp",
+            "side": "chars/drowned/ai/side.webp",
+            "back": "chars/drowned/ai/back.webp",
+            "sheet": "chars/drowned/ai/sheet.webp",
+            "sheetJson": "chars/drowned/ai/sheet.json"
+          },
+          "sizes": {
+            "portrait": [
+              384,
+              384
+            ],
+            "frame": [
+              160,
+              184
+            ]
+          },
+          "animations": [
+            "idle",
+            "walk",
+            "walk_side",
+            "walk_up"
           ]
         }
       ]
@@ -6566,6 +8597,40 @@
           "animations": [
             "move"
           ]
+        },
+        {
+          "style": "ai",
+          "styleName": {
+            "zh": "AI 手繪",
+            "en": "AI painted"
+          },
+          "primary": false,
+          "painted": true,
+          "files": {
+            "portrait": "chars/bronzeman/ai/portrait.webp",
+            "body": "chars/bronzeman/ai/body.webp",
+            "front": "chars/bronzeman/ai/front.webp",
+            "side": "chars/bronzeman/ai/side.webp",
+            "back": "chars/bronzeman/ai/back.webp",
+            "sheet": "chars/bronzeman/ai/sheet.webp",
+            "sheetJson": "chars/bronzeman/ai/sheet.json"
+          },
+          "sizes": {
+            "portrait": [
+              384,
+              384
+            ],
+            "frame": [
+              160,
+              184
+            ]
+          },
+          "animations": [
+            "idle",
+            "walk",
+            "walk_side",
+            "walk_up"
+          ]
         }
       ]
     },
@@ -6633,6 +8698,40 @@
           },
           "animations": [
             "move"
+          ]
+        },
+        {
+          "style": "ai",
+          "styleName": {
+            "zh": "AI 手繪",
+            "en": "AI painted"
+          },
+          "primary": false,
+          "painted": true,
+          "files": {
+            "portrait": "chars/assassin/ai/portrait.webp",
+            "body": "chars/assassin/ai/body.webp",
+            "front": "chars/assassin/ai/front.webp",
+            "side": "chars/assassin/ai/side.webp",
+            "back": "chars/assassin/ai/back.webp",
+            "sheet": "chars/assassin/ai/sheet.webp",
+            "sheetJson": "chars/assassin/ai/sheet.json"
+          },
+          "sizes": {
+            "portrait": [
+              384,
+              384
+            ],
+            "frame": [
+              160,
+              184
+            ]
+          },
+          "animations": [
+            "idle",
+            "walk",
+            "walk_side",
+            "walk_up"
           ]
         }
       ]
@@ -6702,6 +8801,40 @@
           "animations": [
             "move"
           ]
+        },
+        {
+          "style": "ai",
+          "styleName": {
+            "zh": "AI 手繪",
+            "en": "AI painted"
+          },
+          "primary": false,
+          "painted": true,
+          "files": {
+            "portrait": "chars/daoist/ai/portrait.webp",
+            "body": "chars/daoist/ai/body.webp",
+            "front": "chars/daoist/ai/front.webp",
+            "side": "chars/daoist/ai/side.webp",
+            "back": "chars/daoist/ai/back.webp",
+            "sheet": "chars/daoist/ai/sheet.webp",
+            "sheetJson": "chars/daoist/ai/sheet.json"
+          },
+          "sizes": {
+            "portrait": [
+              384,
+              384
+            ],
+            "frame": [
+              160,
+              184
+            ]
+          },
+          "animations": [
+            "idle",
+            "walk",
+            "walk_side",
+            "walk_up"
+          ]
         }
       ]
     },
@@ -6769,6 +8902,40 @@
           },
           "animations": [
             "move"
+          ]
+        },
+        {
+          "style": "ai",
+          "styleName": {
+            "zh": "AI 手繪",
+            "en": "AI painted"
+          },
+          "primary": false,
+          "painted": true,
+          "files": {
+            "portrait": "chars/ironcrab/ai/portrait.webp",
+            "body": "chars/ironcrab/ai/body.webp",
+            "front": "chars/ironcrab/ai/front.webp",
+            "side": "chars/ironcrab/ai/side.webp",
+            "back": "chars/ironcrab/ai/back.webp",
+            "sheet": "chars/ironcrab/ai/sheet.webp",
+            "sheetJson": "chars/ironcrab/ai/sheet.json"
+          },
+          "sizes": {
+            "portrait": [
+              384,
+              384
+            ],
+            "frame": [
+              160,
+              184
+            ]
+          },
+          "animations": [
+            "idle",
+            "walk",
+            "walk_side",
+            "walk_up"
           ]
         }
       ]
@@ -6838,6 +9005,40 @@
           "animations": [
             "move"
           ]
+        },
+        {
+          "style": "ai",
+          "styleName": {
+            "zh": "AI 手繪",
+            "en": "AI painted"
+          },
+          "primary": false,
+          "painted": true,
+          "files": {
+            "portrait": "chars/ghosthornet/ai/portrait.webp",
+            "body": "chars/ghosthornet/ai/body.webp",
+            "front": "chars/ghosthornet/ai/front.webp",
+            "side": "chars/ghosthornet/ai/side.webp",
+            "back": "chars/ghosthornet/ai/back.webp",
+            "sheet": "chars/ghosthornet/ai/sheet.webp",
+            "sheetJson": "chars/ghosthornet/ai/sheet.json"
+          },
+          "sizes": {
+            "portrait": [
+              384,
+              384
+            ],
+            "frame": [
+              160,
+              184
+            ]
+          },
+          "animations": [
+            "idle",
+            "walk",
+            "walk_side",
+            "walk_up"
+          ]
         }
       ]
     },
@@ -6905,6 +9106,40 @@
           },
           "animations": [
             "move"
+          ]
+        },
+        {
+          "style": "ai",
+          "styleName": {
+            "zh": "AI 手繪",
+            "en": "AI painted"
+          },
+          "primary": false,
+          "painted": true,
+          "files": {
+            "portrait": "chars/goldcentipede/ai/portrait.webp",
+            "body": "chars/goldcentipede/ai/body.webp",
+            "front": "chars/goldcentipede/ai/front.webp",
+            "side": "chars/goldcentipede/ai/side.webp",
+            "back": "chars/goldcentipede/ai/back.webp",
+            "sheet": "chars/goldcentipede/ai/sheet.webp",
+            "sheetJson": "chars/goldcentipede/ai/sheet.json"
+          },
+          "sizes": {
+            "portrait": [
+              384,
+              384
+            ],
+            "frame": [
+              160,
+              184
+            ]
+          },
+          "animations": [
+            "idle",
+            "walk",
+            "walk_side",
+            "walk_up"
           ]
         }
       ]
@@ -6974,6 +9209,40 @@
           "animations": [
             "move"
           ]
+        },
+        {
+          "style": "ai",
+          "styleName": {
+            "zh": "AI 手繪",
+            "en": "AI painted"
+          },
+          "primary": false,
+          "painted": true,
+          "files": {
+            "portrait": "chars/netherflame/ai/portrait.webp",
+            "body": "chars/netherflame/ai/body.webp",
+            "front": "chars/netherflame/ai/front.webp",
+            "side": "chars/netherflame/ai/side.webp",
+            "back": "chars/netherflame/ai/back.webp",
+            "sheet": "chars/netherflame/ai/sheet.webp",
+            "sheetJson": "chars/netherflame/ai/sheet.json"
+          },
+          "sizes": {
+            "portrait": [
+              384,
+              384
+            ],
+            "frame": [
+              160,
+              184
+            ]
+          },
+          "animations": [
+            "idle",
+            "walk",
+            "walk_side",
+            "walk_up"
+          ]
         }
       ]
     },
@@ -7041,6 +9310,40 @@
           },
           "animations": [
             "move"
+          ]
+        },
+        {
+          "style": "ai",
+          "styleName": {
+            "zh": "AI 手繪",
+            "en": "AI painted"
+          },
+          "primary": false,
+          "painted": true,
+          "files": {
+            "portrait": "chars/deadwood/ai/portrait.webp",
+            "body": "chars/deadwood/ai/body.webp",
+            "front": "chars/deadwood/ai/front.webp",
+            "side": "chars/deadwood/ai/side.webp",
+            "back": "chars/deadwood/ai/back.webp",
+            "sheet": "chars/deadwood/ai/sheet.webp",
+            "sheetJson": "chars/deadwood/ai/sheet.json"
+          },
+          "sizes": {
+            "portrait": [
+              384,
+              384
+            ],
+            "frame": [
+              160,
+              184
+            ]
+          },
+          "animations": [
+            "idle",
+            "walk",
+            "walk_side",
+            "walk_up"
           ]
         }
       ]
@@ -7110,6 +9413,40 @@
           "animations": [
             "move"
           ]
+        },
+        {
+          "style": "ai",
+          "styleName": {
+            "zh": "AI 手繪",
+            "en": "AI painted"
+          },
+          "primary": false,
+          "painted": true,
+          "files": {
+            "portrait": "chars/thundersprite/ai/portrait.webp",
+            "body": "chars/thundersprite/ai/body.webp",
+            "front": "chars/thundersprite/ai/front.webp",
+            "side": "chars/thundersprite/ai/side.webp",
+            "back": "chars/thundersprite/ai/back.webp",
+            "sheet": "chars/thundersprite/ai/sheet.webp",
+            "sheetJson": "chars/thundersprite/ai/sheet.json"
+          },
+          "sizes": {
+            "portrait": [
+              384,
+              384
+            ],
+            "frame": [
+              160,
+              184
+            ]
+          },
+          "animations": [
+            "idle",
+            "walk",
+            "walk_side",
+            "walk_up"
+          ]
         }
       ]
     },
@@ -7177,6 +9514,40 @@
           },
           "animations": [
             "move"
+          ]
+        },
+        {
+          "style": "ai",
+          "styleName": {
+            "zh": "AI 手繪",
+            "en": "AI painted"
+          },
+          "primary": false,
+          "painted": true,
+          "files": {
+            "portrait": "chars/irondummy/ai/portrait.webp",
+            "body": "chars/irondummy/ai/body.webp",
+            "front": "chars/irondummy/ai/front.webp",
+            "side": "chars/irondummy/ai/side.webp",
+            "back": "chars/irondummy/ai/back.webp",
+            "sheet": "chars/irondummy/ai/sheet.webp",
+            "sheetJson": "chars/irondummy/ai/sheet.json"
+          },
+          "sizes": {
+            "portrait": [
+              384,
+              384
+            ],
+            "frame": [
+              160,
+              184
+            ]
+          },
+          "animations": [
+            "idle",
+            "walk",
+            "walk_side",
+            "walk_up"
           ]
         }
       ]
@@ -7246,6 +9617,40 @@
           "animations": [
             "move"
           ]
+        },
+        {
+          "style": "ai",
+          "styleName": {
+            "zh": "AI 手繪",
+            "en": "AI painted"
+          },
+          "primary": false,
+          "painted": true,
+          "files": {
+            "portrait": "chars/bloodthug/ai/portrait.webp",
+            "body": "chars/bloodthug/ai/body.webp",
+            "front": "chars/bloodthug/ai/front.webp",
+            "side": "chars/bloodthug/ai/side.webp",
+            "back": "chars/bloodthug/ai/back.webp",
+            "sheet": "chars/bloodthug/ai/sheet.webp",
+            "sheetJson": "chars/bloodthug/ai/sheet.json"
+          },
+          "sizes": {
+            "portrait": [
+              384,
+              384
+            ],
+            "frame": [
+              160,
+              184
+            ]
+          },
+          "animations": [
+            "idle",
+            "walk",
+            "walk_side",
+            "walk_up"
+          ]
         }
       ]
     },
@@ -7313,6 +9718,40 @@
           },
           "animations": [
             "move"
+          ]
+        },
+        {
+          "style": "ai",
+          "styleName": {
+            "zh": "AI 手繪",
+            "en": "AI painted"
+          },
+          "primary": false,
+          "painted": true,
+          "files": {
+            "portrait": "chars/ironmonk/ai/portrait.webp",
+            "body": "chars/ironmonk/ai/body.webp",
+            "front": "chars/ironmonk/ai/front.webp",
+            "side": "chars/ironmonk/ai/side.webp",
+            "back": "chars/ironmonk/ai/back.webp",
+            "sheet": "chars/ironmonk/ai/sheet.webp",
+            "sheetJson": "chars/ironmonk/ai/sheet.json"
+          },
+          "sizes": {
+            "portrait": [
+              384,
+              384
+            ],
+            "frame": [
+              160,
+              184
+            ]
+          },
+          "animations": [
+            "idle",
+            "walk",
+            "walk_side",
+            "walk_up"
           ]
         }
       ]
@@ -7382,6 +9821,40 @@
           "animations": [
             "move"
           ]
+        },
+        {
+          "style": "ai",
+          "styleName": {
+            "zh": "AI 手繪",
+            "en": "AI painted"
+          },
+          "primary": false,
+          "painted": true,
+          "files": {
+            "portrait": "chars/frostwolf/ai/portrait.webp",
+            "body": "chars/frostwolf/ai/body.webp",
+            "front": "chars/frostwolf/ai/front.webp",
+            "side": "chars/frostwolf/ai/side.webp",
+            "back": "chars/frostwolf/ai/back.webp",
+            "sheet": "chars/frostwolf/ai/sheet.webp",
+            "sheetJson": "chars/frostwolf/ai/sheet.json"
+          },
+          "sizes": {
+            "portrait": [
+              384,
+              384
+            ],
+            "frame": [
+              160,
+              184
+            ]
+          },
+          "animations": [
+            "idle",
+            "walk",
+            "walk_side",
+            "walk_up"
+          ]
         }
       ]
     },
@@ -7449,6 +9922,40 @@
           },
           "animations": [
             "move"
+          ]
+        },
+        {
+          "style": "ai",
+          "styleName": {
+            "zh": "AI 手繪",
+            "en": "AI painted"
+          },
+          "primary": false,
+          "painted": true,
+          "files": {
+            "portrait": "chars/inkscorpion/ai/portrait.webp",
+            "body": "chars/inkscorpion/ai/body.webp",
+            "front": "chars/inkscorpion/ai/front.webp",
+            "side": "chars/inkscorpion/ai/side.webp",
+            "back": "chars/inkscorpion/ai/back.webp",
+            "sheet": "chars/inkscorpion/ai/sheet.webp",
+            "sheetJson": "chars/inkscorpion/ai/sheet.json"
+          },
+          "sizes": {
+            "portrait": [
+              384,
+              384
+            ],
+            "frame": [
+              160,
+              184
+            ]
+          },
+          "animations": [
+            "idle",
+            "walk",
+            "walk_side",
+            "walk_up"
           ]
         }
       ]
@@ -7518,6 +10025,40 @@
           "animations": [
             "move"
           ]
+        },
+        {
+          "style": "ai",
+          "styleName": {
+            "zh": "AI 手繪",
+            "en": "AI painted"
+          },
+          "primary": false,
+          "painted": true,
+          "files": {
+            "portrait": "chars/blackbone/ai/portrait.webp",
+            "body": "chars/blackbone/ai/body.webp",
+            "front": "chars/blackbone/ai/front.webp",
+            "side": "chars/blackbone/ai/side.webp",
+            "back": "chars/blackbone/ai/back.webp",
+            "sheet": "chars/blackbone/ai/sheet.webp",
+            "sheetJson": "chars/blackbone/ai/sheet.json"
+          },
+          "sizes": {
+            "portrait": [
+              384,
+              384
+            ],
+            "frame": [
+              160,
+              184
+            ]
+          },
+          "animations": [
+            "idle",
+            "walk",
+            "walk_side",
+            "walk_up"
+          ]
         }
       ]
     },
@@ -7585,6 +10126,40 @@
           },
           "animations": [
             "move"
+          ]
+        },
+        {
+          "style": "ai",
+          "styleName": {
+            "zh": "AI 手繪",
+            "en": "AI painted"
+          },
+          "primary": false,
+          "painted": true,
+          "files": {
+            "portrait": "chars/coldpool/ai/portrait.webp",
+            "body": "chars/coldpool/ai/body.webp",
+            "front": "chars/coldpool/ai/front.webp",
+            "side": "chars/coldpool/ai/side.webp",
+            "back": "chars/coldpool/ai/back.webp",
+            "sheet": "chars/coldpool/ai/sheet.webp",
+            "sheetJson": "chars/coldpool/ai/sheet.json"
+          },
+          "sizes": {
+            "portrait": [
+              384,
+              384
+            ],
+            "frame": [
+              160,
+              184
+            ]
+          },
+          "animations": [
+            "idle",
+            "walk",
+            "walk_side",
+            "walk_up"
           ]
         }
       ]
@@ -7654,6 +10229,40 @@
           "animations": [
             "move"
           ]
+        },
+        {
+          "style": "ai",
+          "styleName": {
+            "zh": "AI 手繪",
+            "en": "AI painted"
+          },
+          "primary": false,
+          "painted": true,
+          "files": {
+            "portrait": "chars/bronzejiangshi/ai/portrait.webp",
+            "body": "chars/bronzejiangshi/ai/body.webp",
+            "front": "chars/bronzejiangshi/ai/front.webp",
+            "side": "chars/bronzejiangshi/ai/side.webp",
+            "back": "chars/bronzejiangshi/ai/back.webp",
+            "sheet": "chars/bronzejiangshi/ai/sheet.webp",
+            "sheetJson": "chars/bronzejiangshi/ai/sheet.json"
+          },
+          "sizes": {
+            "portrait": [
+              384,
+              384
+            ],
+            "frame": [
+              160,
+              184
+            ]
+          },
+          "animations": [
+            "idle",
+            "walk",
+            "walk_side",
+            "walk_up"
+          ]
         }
       ]
     },
@@ -7721,6 +10330,40 @@
           },
           "animations": [
             "move"
+          ]
+        },
+        {
+          "style": "ai",
+          "styleName": {
+            "zh": "AI 手繪",
+            "en": "AI painted"
+          },
+          "primary": false,
+          "painted": true,
+          "files": {
+            "portrait": "chars/vajraguardian/ai/portrait.webp",
+            "body": "chars/vajraguardian/ai/body.webp",
+            "front": "chars/vajraguardian/ai/front.webp",
+            "side": "chars/vajraguardian/ai/side.webp",
+            "back": "chars/vajraguardian/ai/back.webp",
+            "sheet": "chars/vajraguardian/ai/sheet.webp",
+            "sheetJson": "chars/vajraguardian/ai/sheet.json"
+          },
+          "sizes": {
+            "portrait": [
+              384,
+              384
+            ],
+            "frame": [
+              160,
+              184
+            ]
+          },
+          "animations": [
+            "idle",
+            "walk",
+            "walk_side",
+            "walk_up"
           ]
         }
       ]
@@ -7790,6 +10433,25 @@
           "animations": [
             "move"
           ]
+        },
+        {
+          "style": "ai",
+          "styleName": {
+            "zh": "AI 手繪",
+            "en": "AI painted"
+          },
+          "primary": false,
+          "painted": true,
+          "files": {
+            "portrait": "chars/netherarcher/ai/portrait.webp"
+          },
+          "sizes": {
+            "portrait": [
+              384,
+              384
+            ]
+          },
+          "animations": []
         }
       ]
     },
@@ -7858,6 +10520,25 @@
           "animations": [
             "move"
           ]
+        },
+        {
+          "style": "ai",
+          "styleName": {
+            "zh": "AI 手繪",
+            "en": "AI painted"
+          },
+          "primary": false,
+          "painted": true,
+          "files": {
+            "portrait": "chars/netherassassin/ai/portrait.webp"
+          },
+          "sizes": {
+            "portrait": [
+              384,
+              384
+            ]
+          },
+          "animations": []
         }
       ]
     },
@@ -7926,6 +10607,25 @@
           "animations": [
             "move"
           ]
+        },
+        {
+          "style": "ai",
+          "styleName": {
+            "zh": "AI 手繪",
+            "en": "AI painted"
+          },
+          "primary": false,
+          "painted": true,
+          "files": {
+            "portrait": "chars/blackdaoist/ai/portrait.webp"
+          },
+          "sizes": {
+            "portrait": [
+              384,
+              384
+            ]
+          },
+          "animations": []
         }
       ]
     },
@@ -8025,6 +10725,40 @@
           "colours": {
             "portrait": 10,
             "sheet": 6
+          },
+          "animations": [
+            "idle",
+            "walk",
+            "walk_side",
+            "walk_up"
+          ]
+        },
+        {
+          "style": "ai",
+          "styleName": {
+            "zh": "AI 手繪",
+            "en": "AI painted"
+          },
+          "primary": false,
+          "painted": true,
+          "files": {
+            "portrait": "chars/hubanxian/ai/portrait.webp",
+            "body": "chars/hubanxian/ai/body.webp",
+            "front": "chars/hubanxian/ai/front.webp",
+            "side": "chars/hubanxian/ai/side.webp",
+            "back": "chars/hubanxian/ai/back.webp",
+            "sheet": "chars/hubanxian/ai/sheet.webp",
+            "sheetJson": "chars/hubanxian/ai/sheet.json"
+          },
+          "sizes": {
+            "portrait": [
+              384,
+              384
+            ],
+            "frame": [
+              160,
+              184
+            ]
           },
           "animations": [
             "idle",
@@ -8138,6 +10872,40 @@
             "walk_side",
             "walk_up"
           ]
+        },
+        {
+          "style": "ai",
+          "styleName": {
+            "zh": "AI 手繪",
+            "en": "AI painted"
+          },
+          "primary": false,
+          "painted": true,
+          "files": {
+            "portrait": "chars/jiabafang/ai/portrait.webp",
+            "body": "chars/jiabafang/ai/body.webp",
+            "front": "chars/jiabafang/ai/front.webp",
+            "side": "chars/jiabafang/ai/side.webp",
+            "back": "chars/jiabafang/ai/back.webp",
+            "sheet": "chars/jiabafang/ai/sheet.webp",
+            "sheetJson": "chars/jiabafang/ai/sheet.json"
+          },
+          "sizes": {
+            "portrait": [
+              384,
+              384
+            ],
+            "frame": [
+              160,
+              184
+            ]
+          },
+          "animations": [
+            "idle",
+            "walk",
+            "walk_side",
+            "walk_up"
+          ]
         }
       ]
     },
@@ -8237,6 +11005,40 @@
           "colours": {
             "portrait": 7,
             "sheet": 6
+          },
+          "animations": [
+            "idle",
+            "walk",
+            "walk_side",
+            "walk_up"
+          ]
+        },
+        {
+          "style": "ai",
+          "styleName": {
+            "zh": "AI 手繪",
+            "en": "AI painted"
+          },
+          "primary": false,
+          "painted": true,
+          "files": {
+            "portrait": "chars/wudadan/ai/portrait.webp",
+            "body": "chars/wudadan/ai/body.webp",
+            "front": "chars/wudadan/ai/front.webp",
+            "side": "chars/wudadan/ai/side.webp",
+            "back": "chars/wudadan/ai/back.webp",
+            "sheet": "chars/wudadan/ai/sheet.webp",
+            "sheetJson": "chars/wudadan/ai/sheet.json"
+          },
+          "sizes": {
+            "portrait": [
+              384,
+              384
+            ],
+            "frame": [
+              160,
+              184
+            ]
           },
           "animations": [
             "idle",
@@ -8350,6 +11152,40 @@
             "walk_side",
             "walk_up"
           ]
+        },
+        {
+          "style": "ai",
+          "styleName": {
+            "zh": "AI 手繪",
+            "en": "AI painted"
+          },
+          "primary": false,
+          "painted": true,
+          "files": {
+            "portrait": "chars/wenduizhang/ai/portrait.webp",
+            "body": "chars/wenduizhang/ai/body.webp",
+            "front": "chars/wenduizhang/ai/front.webp",
+            "side": "chars/wenduizhang/ai/side.webp",
+            "back": "chars/wenduizhang/ai/back.webp",
+            "sheet": "chars/wenduizhang/ai/sheet.webp",
+            "sheetJson": "chars/wenduizhang/ai/sheet.json"
+          },
+          "sizes": {
+            "portrait": [
+              384,
+              384
+            ],
+            "frame": [
+              160,
+              184
+            ]
+          },
+          "animations": [
+            "idle",
+            "walk",
+            "walk_side",
+            "walk_up"
+          ]
         }
       ]
     },
@@ -8449,6 +11285,40 @@
           "colours": {
             "portrait": 7,
             "sheet": 6
+          },
+          "animations": [
+            "idle",
+            "walk",
+            "walk_side",
+            "walk_up"
+          ]
+        },
+        {
+          "style": "ai",
+          "styleName": {
+            "zh": "AI 手繪",
+            "en": "AI painted"
+          },
+          "primary": false,
+          "painted": true,
+          "files": {
+            "portrait": "chars/suxiaowan/ai/portrait.webp",
+            "body": "chars/suxiaowan/ai/body.webp",
+            "front": "chars/suxiaowan/ai/front.webp",
+            "side": "chars/suxiaowan/ai/side.webp",
+            "back": "chars/suxiaowan/ai/back.webp",
+            "sheet": "chars/suxiaowan/ai/sheet.webp",
+            "sheetJson": "chars/suxiaowan/ai/sheet.json"
+          },
+          "sizes": {
+            "portrait": [
+              384,
+              384
+            ],
+            "frame": [
+              160,
+              184
+            ]
           },
           "animations": [
             "idle",
@@ -8562,6 +11432,40 @@
             "walk_side",
             "walk_up"
           ]
+        },
+        {
+          "style": "ai",
+          "styleName": {
+            "zh": "AI 手繪",
+            "en": "AI painted"
+          },
+          "primary": false,
+          "painted": true,
+          "files": {
+            "portrait": "chars/chutiankuo/ai/portrait.webp",
+            "body": "chars/chutiankuo/ai/body.webp",
+            "front": "chars/chutiankuo/ai/front.webp",
+            "side": "chars/chutiankuo/ai/side.webp",
+            "back": "chars/chutiankuo/ai/back.webp",
+            "sheet": "chars/chutiankuo/ai/sheet.webp",
+            "sheetJson": "chars/chutiankuo/ai/sheet.json"
+          },
+          "sizes": {
+            "portrait": [
+              384,
+              384
+            ],
+            "frame": [
+              160,
+              184
+            ]
+          },
+          "animations": [
+            "idle",
+            "walk",
+            "walk_side",
+            "walk_up"
+          ]
         }
       ]
     },
@@ -8661,6 +11565,40 @@
           "colours": {
             "portrait": 8,
             "sheet": 6
+          },
+          "animations": [
+            "idle",
+            "walk",
+            "walk_side",
+            "walk_up"
+          ]
+        },
+        {
+          "style": "ai",
+          "styleName": {
+            "zh": "AI 手繪",
+            "en": "AI painted"
+          },
+          "primary": false,
+          "painted": true,
+          "files": {
+            "portrait": "chars/niubaobao/ai/portrait.webp",
+            "body": "chars/niubaobao/ai/body.webp",
+            "front": "chars/niubaobao/ai/front.webp",
+            "side": "chars/niubaobao/ai/side.webp",
+            "back": "chars/niubaobao/ai/back.webp",
+            "sheet": "chars/niubaobao/ai/sheet.webp",
+            "sheetJson": "chars/niubaobao/ai/sheet.json"
+          },
+          "sizes": {
+            "portrait": [
+              384,
+              384
+            ],
+            "frame": [
+              160,
+              184
+            ]
           },
           "animations": [
             "idle",
@@ -8774,6 +11712,40 @@
             "walk_side",
             "walk_up"
           ]
+        },
+        {
+          "style": "ai",
+          "styleName": {
+            "zh": "AI 手繪",
+            "en": "AI painted"
+          },
+          "primary": false,
+          "painted": true,
+          "files": {
+            "portrait": "chars/mojide/ai/portrait.webp",
+            "body": "chars/mojide/ai/body.webp",
+            "front": "chars/mojide/ai/front.webp",
+            "side": "chars/mojide/ai/side.webp",
+            "back": "chars/mojide/ai/back.webp",
+            "sheet": "chars/mojide/ai/sheet.webp",
+            "sheetJson": "chars/mojide/ai/sheet.json"
+          },
+          "sizes": {
+            "portrait": [
+              384,
+              384
+            ],
+            "frame": [
+              160,
+              184
+            ]
+          },
+          "animations": [
+            "idle",
+            "walk",
+            "walk_side",
+            "walk_up"
+          ]
         }
       ]
     },
@@ -8873,6 +11845,40 @@
           "colours": {
             "portrait": 8,
             "sheet": 6
+          },
+          "animations": [
+            "idle",
+            "walk",
+            "walk_side",
+            "walk_up"
+          ]
+        },
+        {
+          "style": "ai",
+          "styleName": {
+            "zh": "AI 手繪",
+            "en": "AI painted"
+          },
+          "primary": false,
+          "painted": true,
+          "files": {
+            "portrait": "chars/huotianxia/ai/portrait.webp",
+            "body": "chars/huotianxia/ai/body.webp",
+            "front": "chars/huotianxia/ai/front.webp",
+            "side": "chars/huotianxia/ai/side.webp",
+            "back": "chars/huotianxia/ai/back.webp",
+            "sheet": "chars/huotianxia/ai/sheet.webp",
+            "sheetJson": "chars/huotianxia/ai/sheet.json"
+          },
+          "sizes": {
+            "portrait": [
+              384,
+              384
+            ],
+            "frame": [
+              160,
+              184
+            ]
           },
           "animations": [
             "idle",
@@ -8986,6 +11992,40 @@
             "walk_side",
             "walk_up"
           ]
+        },
+        {
+          "style": "ai",
+          "styleName": {
+            "zh": "AI 手繪",
+            "en": "AI painted"
+          },
+          "primary": false,
+          "painted": true,
+          "files": {
+            "portrait": "chars/mowuya/ai/portrait.webp",
+            "body": "chars/mowuya/ai/body.webp",
+            "front": "chars/mowuya/ai/front.webp",
+            "side": "chars/mowuya/ai/side.webp",
+            "back": "chars/mowuya/ai/back.webp",
+            "sheet": "chars/mowuya/ai/sheet.webp",
+            "sheetJson": "chars/mowuya/ai/sheet.json"
+          },
+          "sizes": {
+            "portrait": [
+              384,
+              384
+            ],
+            "frame": [
+              160,
+              184
+            ]
+          },
+          "animations": [
+            "idle",
+            "walk",
+            "walk_side",
+            "walk_up"
+          ]
         }
       ]
     },
@@ -9092,6 +12132,40 @@
             "walk_side",
             "walk_up"
           ]
+        },
+        {
+          "style": "ai",
+          "styleName": {
+            "zh": "AI 手繪",
+            "en": "AI painted"
+          },
+          "primary": false,
+          "painted": true,
+          "files": {
+            "portrait": "chars/aman/ai/portrait.webp",
+            "body": "chars/aman/ai/body.webp",
+            "front": "chars/aman/ai/front.webp",
+            "side": "chars/aman/ai/side.webp",
+            "back": "chars/aman/ai/back.webp",
+            "sheet": "chars/aman/ai/sheet.webp",
+            "sheetJson": "chars/aman/ai/sheet.json"
+          },
+          "sizes": {
+            "portrait": [
+              384,
+              384
+            ],
+            "frame": [
+              160,
+              184
+            ]
+          },
+          "animations": [
+            "idle",
+            "walk",
+            "walk_side",
+            "walk_up"
+          ]
         }
       ]
     },
@@ -9160,6 +12234,25 @@
           "animations": [
             "move"
           ]
+        },
+        {
+          "style": "ai",
+          "styleName": {
+            "zh": "AI 手繪",
+            "en": "AI painted"
+          },
+          "primary": false,
+          "painted": true,
+          "files": {
+            "portrait": "chars/acolyte/ai/portrait.webp"
+          },
+          "sizes": {
+            "portrait": [
+              384,
+              384
+            ]
+          },
+          "animations": []
         }
       ]
     },
@@ -9228,6 +12321,25 @@
           "animations": [
             "move"
           ]
+        },
+        {
+          "style": "ai",
+          "styleName": {
+            "zh": "AI 手繪",
+            "en": "AI painted"
+          },
+          "primary": false,
+          "painted": true,
+          "files": {
+            "portrait": "chars/pirate/ai/portrait.webp"
+          },
+          "sizes": {
+            "portrait": [
+              384,
+              384
+            ]
+          },
+          "animations": []
         }
       ]
     },
@@ -9296,6 +12408,25 @@
           "animations": [
             "move"
           ]
+        },
+        {
+          "style": "ai",
+          "styleName": {
+            "zh": "AI 手繪",
+            "en": "AI painted"
+          },
+          "primary": false,
+          "painted": true,
+          "files": {
+            "portrait": "chars/mudspirit/ai/portrait.webp"
+          },
+          "sizes": {
+            "portrait": [
+              384,
+              384
+            ]
+          },
+          "animations": []
         }
       ]
     },
@@ -9364,6 +12495,25 @@
           "animations": [
             "move"
           ]
+        },
+        {
+          "style": "ai",
+          "styleName": {
+            "zh": "AI 手繪",
+            "en": "AI painted"
+          },
+          "primary": false,
+          "painted": true,
+          "files": {
+            "portrait": "chars/glowcap/ai/portrait.webp"
+          },
+          "sizes": {
+            "portrait": [
+              384,
+              384
+            ]
+          },
+          "animations": []
         }
       ]
     },
@@ -9432,6 +12582,25 @@
           "animations": [
             "move"
           ]
+        },
+        {
+          "style": "ai",
+          "styleName": {
+            "zh": "AI 手繪",
+            "en": "AI painted"
+          },
+          "primary": false,
+          "painted": true,
+          "files": {
+            "portrait": "chars/lotusghost/ai/portrait.webp"
+          },
+          "sizes": {
+            "portrait": [
+              384,
+              384
+            ]
+          },
+          "animations": []
         }
       ]
     },
@@ -9500,6 +12669,25 @@
           "animations": [
             "move"
           ]
+        },
+        {
+          "style": "ai",
+          "styleName": {
+            "zh": "AI 手繪",
+            "en": "AI painted"
+          },
+          "primary": false,
+          "painted": true,
+          "files": {
+            "portrait": "chars/redpaper/ai/portrait.webp"
+          },
+          "sizes": {
+            "portrait": [
+              384,
+              384
+            ]
+          },
+          "animations": []
         }
       ]
     },
@@ -9568,6 +12756,25 @@
           "animations": [
             "move"
           ]
+        },
+        {
+          "style": "ai",
+          "styleName": {
+            "zh": "AI 手繪",
+            "en": "AI painted"
+          },
+          "primary": false,
+          "painted": true,
+          "files": {
+            "portrait": "chars/goldsnake/ai/portrait.webp"
+          },
+          "sizes": {
+            "portrait": [
+              384,
+              384
+            ]
+          },
+          "animations": []
         }
       ]
     },
@@ -9636,6 +12843,25 @@
           "animations": [
             "move"
           ]
+        },
+        {
+          "style": "ai",
+          "styleName": {
+            "zh": "AI 手繪",
+            "en": "AI painted"
+          },
+          "primary": false,
+          "painted": true,
+          "files": {
+            "portrait": "chars/bamboosprite/ai/portrait.webp"
+          },
+          "sizes": {
+            "portrait": [
+              384,
+              384
+            ]
+          },
+          "animations": []
         }
       ]
     },
@@ -9704,6 +12930,25 @@
           "animations": [
             "move"
           ]
+        },
+        {
+          "style": "ai",
+          "styleName": {
+            "zh": "AI 手繪",
+            "en": "AI painted"
+          },
+          "primary": false,
+          "painted": true,
+          "files": {
+            "portrait": "chars/firehornet/ai/portrait.webp"
+          },
+          "sizes": {
+            "portrait": [
+              384,
+              384
+            ]
+          },
+          "animations": []
         }
       ]
     },
@@ -9772,6 +13017,25 @@
           "animations": [
             "move"
           ]
+        },
+        {
+          "style": "ai",
+          "styleName": {
+            "zh": "AI 手繪",
+            "en": "AI painted"
+          },
+          "primary": false,
+          "painted": true,
+          "files": {
+            "portrait": "chars/lavacrab/ai/portrait.webp"
+          },
+          "sizes": {
+            "portrait": [
+              384,
+              384
+            ]
+          },
+          "animations": []
         }
       ]
     },
@@ -9840,6 +13104,25 @@
           "animations": [
             "move"
           ]
+        },
+        {
+          "style": "ai",
+          "styleName": {
+            "zh": "AI 手繪",
+            "en": "AI painted"
+          },
+          "primary": false,
+          "painted": true,
+          "files": {
+            "portrait": "chars/lavawolf/ai/portrait.webp"
+          },
+          "sizes": {
+            "portrait": [
+              384,
+              384
+            ]
+          },
+          "animations": []
         }
       ]
     },
@@ -9908,6 +13191,25 @@
           "animations": [
             "move"
           ]
+        },
+        {
+          "style": "ai",
+          "styleName": {
+            "zh": "AI 手繪",
+            "en": "AI painted"
+          },
+          "primary": false,
+          "painted": true,
+          "files": {
+            "portrait": "chars/lavascorpion/ai/portrait.webp"
+          },
+          "sizes": {
+            "portrait": [
+              384,
+              384
+            ]
+          },
+          "animations": []
         }
       ]
     },
@@ -9976,6 +13278,25 @@
           "animations": [
             "move"
           ]
+        },
+        {
+          "style": "ai",
+          "styleName": {
+            "zh": "AI 手繪",
+            "en": "AI painted"
+          },
+          "primary": false,
+          "painted": true,
+          "files": {
+            "portrait": "chars/bellguard/ai/portrait.webp"
+          },
+          "sizes": {
+            "portrait": [
+              384,
+              384
+            ]
+          },
+          "animations": []
         }
       ]
     },
@@ -10044,6 +13365,25 @@
           "animations": [
             "move"
           ]
+        },
+        {
+          "style": "ai",
+          "styleName": {
+            "zh": "AI 手繪",
+            "en": "AI painted"
+          },
+          "primary": false,
+          "painted": true,
+          "files": {
+            "portrait": "chars/icebat/ai/portrait.webp"
+          },
+          "sizes": {
+            "portrait": [
+              384,
+              384
+            ]
+          },
+          "animations": []
         }
       ]
     },
@@ -10112,6 +13452,25 @@
           "animations": [
             "move"
           ]
+        },
+        {
+          "style": "ai",
+          "styleName": {
+            "zh": "AI 手繪",
+            "en": "AI painted"
+          },
+          "primary": false,
+          "painted": true,
+          "files": {
+            "portrait": "chars/snowmonkey/ai/portrait.webp"
+          },
+          "sizes": {
+            "portrait": [
+              384,
+              384
+            ]
+          },
+          "animations": []
         }
       ]
     },
@@ -10180,6 +13539,25 @@
           "animations": [
             "move"
           ]
+        },
+        {
+          "style": "ai",
+          "styleName": {
+            "zh": "AI 手繪",
+            "en": "AI painted"
+          },
+          "primary": false,
+          "painted": true,
+          "files": {
+            "portrait": "chars/snowsprite/ai/portrait.webp"
+          },
+          "sizes": {
+            "portrait": [
+              384,
+              384
+            ]
+          },
+          "animations": []
         }
       ]
     },
@@ -10248,6 +13626,25 @@
           "animations": [
             "move"
           ]
+        },
+        {
+          "style": "ai",
+          "styleName": {
+            "zh": "AI 手繪",
+            "en": "AI painted"
+          },
+          "primary": false,
+          "painted": true,
+          "files": {
+            "portrait": "chars/iceboar/ai/portrait.webp"
+          },
+          "sizes": {
+            "portrait": [
+              384,
+              384
+            ]
+          },
+          "animations": []
         }
       ]
     },
@@ -10316,6 +13713,25 @@
           "animations": [
             "move"
           ]
+        },
+        {
+          "style": "ai",
+          "styleName": {
+            "zh": "AI 手繪",
+            "en": "AI painted"
+          },
+          "primary": false,
+          "painted": true,
+          "files": {
+            "portrait": "chars/icejiangshi/ai/portrait.webp"
+          },
+          "sizes": {
+            "portrait": [
+              384,
+              384
+            ]
+          },
+          "animations": []
         }
       ]
     },
@@ -10384,6 +13800,25 @@
           "animations": [
             "move"
           ]
+        },
+        {
+          "style": "ai",
+          "styleName": {
+            "zh": "AI 手繪",
+            "en": "AI painted"
+          },
+          "primary": false,
+          "painted": true,
+          "files": {
+            "portrait": "chars/bellfire/ai/portrait.webp"
+          },
+          "sizes": {
+            "portrait": [
+              384,
+              384
+            ]
+          },
+          "animations": []
         }
       ]
     },
@@ -10452,6 +13887,25 @@
           "animations": [
             "move"
           ]
+        },
+        {
+          "style": "ai",
+          "styleName": {
+            "zh": "AI 手繪",
+            "en": "AI painted"
+          },
+          "primary": false,
+          "painted": true,
+          "files": {
+            "portrait": "chars/bellpuppet/ai/portrait.webp"
+          },
+          "sizes": {
+            "portrait": [
+              384,
+              384
+            ]
+          },
+          "animations": []
         }
       ]
     },
@@ -10520,6 +13974,25 @@
           "animations": [
             "move"
           ]
+        },
+        {
+          "style": "ai",
+          "styleName": {
+            "zh": "AI 手繪",
+            "en": "AI painted"
+          },
+          "primary": false,
+          "painted": true,
+          "files": {
+            "portrait": "chars/goldbone/ai/portrait.webp"
+          },
+          "sizes": {
+            "portrait": [
+              384,
+              384
+            ]
+          },
+          "animations": []
         }
       ]
     },
@@ -10588,6 +14061,25 @@
           "animations": [
             "move"
           ]
+        },
+        {
+          "style": "ai",
+          "styleName": {
+            "zh": "AI 手繪",
+            "en": "AI painted"
+          },
+          "primary": false,
+          "painted": true,
+          "files": {
+            "portrait": "chars/jadetoad/ai/portrait.webp"
+          },
+          "sizes": {
+            "portrait": [
+              384,
+              384
+            ]
+          },
+          "animations": []
         }
       ]
     },
@@ -10656,6 +14148,25 @@
           "animations": [
             "move"
           ]
+        },
+        {
+          "style": "ai",
+          "styleName": {
+            "zh": "AI 手繪",
+            "en": "AI painted"
+          },
+          "primary": false,
+          "painted": true,
+          "files": {
+            "portrait": "chars/greatbell/ai/portrait.webp"
+          },
+          "sizes": {
+            "portrait": [
+              384,
+              384
+            ]
+          },
+          "animations": []
         }
       ]
     },
@@ -10764,6 +14275,40 @@
             "walk",
             "walk_side"
           ]
+        },
+        {
+          "style": "ai",
+          "styleName": {
+            "zh": "AI 手繪",
+            "en": "AI painted"
+          },
+          "primary": false,
+          "painted": true,
+          "files": {
+            "portrait": "chars/jingci/ai/portrait.webp",
+            "body": "chars/jingci/ai/body.webp",
+            "front": "chars/jingci/ai/front.webp",
+            "side": "chars/jingci/ai/side.webp",
+            "back": "chars/jingci/ai/back.webp",
+            "sheet": "chars/jingci/ai/sheet.webp",
+            "sheetJson": "chars/jingci/ai/sheet.json"
+          },
+          "sizes": {
+            "portrait": [
+              384,
+              384
+            ],
+            "frame": [
+              160,
+              184
+            ]
+          },
+          "animations": [
+            "idle",
+            "walk",
+            "walk_side",
+            "walk_up"
+          ]
         }
       ]
     },
@@ -10868,6 +14413,40 @@
             "idle",
             "walk",
             "walk_side"
+          ]
+        },
+        {
+          "style": "ai",
+          "styleName": {
+            "zh": "AI 手繪",
+            "en": "AI painted"
+          },
+          "primary": false,
+          "painted": true,
+          "files": {
+            "portrait": "chars/sx_grandmaster/ai/portrait.webp",
+            "body": "chars/sx_grandmaster/ai/body.webp",
+            "front": "chars/sx_grandmaster/ai/front.webp",
+            "side": "chars/sx_grandmaster/ai/side.webp",
+            "back": "chars/sx_grandmaster/ai/back.webp",
+            "sheet": "chars/sx_grandmaster/ai/sheet.webp",
+            "sheetJson": "chars/sx_grandmaster/ai/sheet.json"
+          },
+          "sizes": {
+            "portrait": [
+              384,
+              384
+            ],
+            "frame": [
+              160,
+              184
+            ]
+          },
+          "animations": [
+            "idle",
+            "walk",
+            "walk_side",
+            "walk_up"
           ]
         }
       ]
@@ -10974,6 +14553,25 @@
             "walk",
             "walk_side"
           ]
+        },
+        {
+          "style": "ai",
+          "styleName": {
+            "zh": "AI 手繪",
+            "en": "AI painted"
+          },
+          "primary": false,
+          "painted": true,
+          "files": {
+            "portrait": "chars/sx_smith/ai/portrait.webp"
+          },
+          "sizes": {
+            "portrait": [
+              384,
+              384
+            ]
+          },
+          "animations": []
         }
       ]
     },
@@ -11079,6 +14677,25 @@
             "walk",
             "walk_side"
           ]
+        },
+        {
+          "style": "ai",
+          "styleName": {
+            "zh": "AI 手繪",
+            "en": "AI painted"
+          },
+          "primary": false,
+          "painted": true,
+          "files": {
+            "portrait": "chars/sx_founder/ai/portrait.webp"
+          },
+          "sizes": {
+            "portrait": [
+              384,
+              384
+            ]
+          },
+          "animations": []
         }
       ]
     },
@@ -11184,6 +14801,25 @@
             "walk",
             "walk_side"
           ]
+        },
+        {
+          "style": "ai",
+          "styleName": {
+            "zh": "AI 手繪",
+            "en": "AI painted"
+          },
+          "primary": false,
+          "painted": true,
+          "files": {
+            "portrait": "chars/sx_scout/ai/portrait.webp"
+          },
+          "sizes": {
+            "portrait": [
+              384,
+              384
+            ]
+          },
+          "animations": []
         }
       ]
     },
@@ -11289,6 +14925,25 @@
             "walk",
             "walk_side"
           ]
+        },
+        {
+          "style": "ai",
+          "styleName": {
+            "zh": "AI 手繪",
+            "en": "AI painted"
+          },
+          "primary": false,
+          "painted": true,
+          "files": {
+            "portrait": "chars/sx_disciple/ai/portrait.webp"
+          },
+          "sizes": {
+            "portrait": [
+              384,
+              384
+            ]
+          },
+          "animations": []
         }
       ]
     },
@@ -11394,6 +15049,25 @@
             "walk",
             "walk_side"
           ]
+        },
+        {
+          "style": "ai",
+          "styleName": {
+            "zh": "AI 手繪",
+            "en": "AI painted"
+          },
+          "primary": false,
+          "painted": true,
+          "files": {
+            "portrait": "chars/sx_archer/ai/portrait.webp"
+          },
+          "sizes": {
+            "portrait": [
+              384,
+              384
+            ]
+          },
+          "animations": []
         }
       ]
     },
@@ -11499,6 +15173,25 @@
             "walk",
             "walk_side"
           ]
+        },
+        {
+          "style": "ai",
+          "styleName": {
+            "zh": "AI 手繪",
+            "en": "AI painted"
+          },
+          "primary": false,
+          "painted": true,
+          "files": {
+            "portrait": "chars/sx_saber/ai/portrait.webp"
+          },
+          "sizes": {
+            "portrait": [
+              384,
+              384
+            ]
+          },
+          "animations": []
         }
       ]
     },
@@ -11604,6 +15297,25 @@
             "walk",
             "walk_side"
           ]
+        },
+        {
+          "style": "ai",
+          "styleName": {
+            "zh": "AI 手繪",
+            "en": "AI painted"
+          },
+          "primary": false,
+          "painted": true,
+          "files": {
+            "portrait": "chars/sx_sword/ai/portrait.webp"
+          },
+          "sizes": {
+            "portrait": [
+              384,
+              384
+            ]
+          },
+          "animations": []
         }
       ]
     },
@@ -11709,6 +15421,25 @@
             "walk",
             "walk_side"
           ]
+        },
+        {
+          "style": "ai",
+          "styleName": {
+            "zh": "AI 手繪",
+            "en": "AI painted"
+          },
+          "primary": false,
+          "painted": true,
+          "files": {
+            "portrait": "chars/sx_hidden/ai/portrait.webp"
+          },
+          "sizes": {
+            "portrait": [
+              384,
+              384
+            ]
+          },
+          "animations": []
         }
       ]
     },
@@ -11814,6 +15545,25 @@
             "walk",
             "walk_side"
           ]
+        },
+        {
+          "style": "ai",
+          "styleName": {
+            "zh": "AI 手繪",
+            "en": "AI painted"
+          },
+          "primary": false,
+          "painted": true,
+          "files": {
+            "portrait": "chars/sx_spear/ai/portrait.webp"
+          },
+          "sizes": {
+            "portrait": [
+              384,
+              384
+            ]
+          },
+          "animations": []
         }
       ]
     },
@@ -11919,6 +15669,25 @@
             "walk",
             "walk_side"
           ]
+        },
+        {
+          "style": "ai",
+          "styleName": {
+            "zh": "AI 手繪",
+            "en": "AI painted"
+          },
+          "primary": false,
+          "painted": true,
+          "files": {
+            "portrait": "chars/sx_inner/ai/portrait.webp"
+          },
+          "sizes": {
+            "portrait": [
+              384,
+              384
+            ]
+          },
+          "animations": []
         }
       ]
     },
@@ -12024,6 +15793,25 @@
             "walk",
             "walk_side"
           ]
+        },
+        {
+          "style": "ai",
+          "styleName": {
+            "zh": "AI 手繪",
+            "en": "AI painted"
+          },
+          "primary": false,
+          "painted": true,
+          "files": {
+            "portrait": "chars/sx_swordform/ai/portrait.webp"
+          },
+          "sizes": {
+            "portrait": [
+              384,
+              384
+            ]
+          },
+          "animations": []
         }
       ]
     },
@@ -12129,6 +15917,25 @@
             "walk",
             "walk_side"
           ]
+        },
+        {
+          "style": "ai",
+          "styleName": {
+            "zh": "AI 手繪",
+            "en": "AI painted"
+          },
+          "primary": false,
+          "painted": true,
+          "files": {
+            "portrait": "chars/sx_crossbow/ai/portrait.webp"
+          },
+          "sizes": {
+            "portrait": [
+              384,
+              384
+            ]
+          },
+          "animations": []
         }
       ]
     },
@@ -12234,6 +16041,25 @@
             "walk",
             "walk_side"
           ]
+        },
+        {
+          "style": "ai",
+          "styleName": {
+            "zh": "AI 手繪",
+            "en": "AI painted"
+          },
+          "primary": false,
+          "painted": true,
+          "files": {
+            "portrait": "chars/sx_master/ai/portrait.webp"
+          },
+          "sizes": {
+            "portrait": [
+              384,
+              384
+            ]
+          },
+          "animations": []
         }
       ]
     },
@@ -12339,6 +16165,25 @@
             "walk",
             "walk_side"
           ]
+        },
+        {
+          "style": "ai",
+          "styleName": {
+            "zh": "AI 手繪",
+            "en": "AI painted"
+          },
+          "primary": false,
+          "painted": true,
+          "files": {
+            "portrait": "chars/sx_starbow/ai/portrait.webp"
+          },
+          "sizes": {
+            "portrait": [
+              384,
+              384
+            ]
+          },
+          "animations": []
         }
       ]
     },
@@ -13284,6 +17129,25 @@
             "walk",
             "walk_side"
           ]
+        },
+        {
+          "style": "ai",
+          "styleName": {
+            "zh": "AI 手繪",
+            "en": "AI painted"
+          },
+          "primary": false,
+          "painted": true,
+          "files": {
+            "portrait": "chars/sx_lm_saber/ai/portrait.webp"
+          },
+          "sizes": {
+            "portrait": [
+              384,
+              384
+            ]
+          },
+          "animations": []
         }
       ]
     },
@@ -13389,6 +17253,25 @@
             "walk",
             "walk_side"
           ]
+        },
+        {
+          "style": "ai",
+          "styleName": {
+            "zh": "AI 手繪",
+            "en": "AI painted"
+          },
+          "primary": false,
+          "painted": true,
+          "files": {
+            "portrait": "chars/sx_hj_sword/ai/portrait.webp"
+          },
+          "sizes": {
+            "portrait": [
+              384,
+              384
+            ]
+          },
+          "animations": []
         }
       ]
     },
@@ -13494,6 +17377,25 @@
             "walk",
             "walk_side"
           ]
+        },
+        {
+          "style": "ai",
+          "styleName": {
+            "zh": "AI 手繪",
+            "en": "AI painted"
+          },
+          "primary": false,
+          "painted": true,
+          "files": {
+            "portrait": "chars/sx_qf_monk/ai/portrait.webp"
+          },
+          "sizes": {
+            "portrait": [
+              384,
+              384
+            ]
+          },
+          "animations": []
         }
       ]
     },
@@ -13599,6 +17501,25 @@
             "walk",
             "walk_side"
           ]
+        },
+        {
+          "style": "ai",
+          "styleName": {
+            "zh": "AI 手繪",
+            "en": "AI painted"
+          },
+          "primary": false,
+          "painted": true,
+          "files": {
+            "portrait": "chars/sx_bl_palm/ai/portrait.webp"
+          },
+          "sizes": {
+            "portrait": [
+              384,
+              384
+            ]
+          },
+          "animations": []
         }
       ]
     },
@@ -13704,6 +17625,25 @@
             "walk",
             "walk_side"
           ]
+        },
+        {
+          "style": "ai",
+          "styleName": {
+            "zh": "AI 手繪",
+            "en": "AI painted"
+          },
+          "primary": false,
+          "painted": true,
+          "files": {
+            "portrait": "chars/sx_ym_assassin/ai/portrait.webp"
+          },
+          "sizes": {
+            "portrait": [
+              384,
+              384
+            ]
+          },
+          "animations": []
         }
       ]
     },
@@ -13809,6 +17749,25 @@
             "walk",
             "walk_side"
           ]
+        },
+        {
+          "style": "ai",
+          "styleName": {
+            "zh": "AI 手繪",
+            "en": "AI painted"
+          },
+          "primary": false,
+          "painted": true,
+          "files": {
+            "portrait": "chars/sx_yy_tiger/ai/portrait.webp"
+          },
+          "sizes": {
+            "portrait": [
+              384,
+              384
+            ]
+          },
+          "animations": []
         }
       ]
     },
@@ -14019,6 +17978,25 @@
             "walk",
             "walk_side"
           ]
+        },
+        {
+          "style": "ai",
+          "styleName": {
+            "zh": "AI 手繪",
+            "en": "AI painted"
+          },
+          "primary": false,
+          "painted": true,
+          "files": {
+            "portrait": "chars/sx_hf_club/ai/portrait.webp"
+          },
+          "sizes": {
+            "portrait": [
+              384,
+              384
+            ]
+          },
+          "animations": []
         }
       ]
     },
@@ -14124,6 +18102,25 @@
             "walk",
             "walk_side"
           ]
+        },
+        {
+          "style": "ai",
+          "styleName": {
+            "zh": "AI 手繪",
+            "en": "AI painted"
+          },
+          "primary": false,
+          "painted": true,
+          "files": {
+            "portrait": "chars/sx_xd_blood/ai/portrait.webp"
+          },
+          "sizes": {
+            "portrait": [
+              384,
+              384
+            ]
+          },
+          "animations": []
         }
       ]
     },
@@ -14229,6 +18226,25 @@
             "walk",
             "walk_side"
           ]
+        },
+        {
+          "style": "ai",
+          "styleName": {
+            "zh": "AI 手繪",
+            "en": "AI painted"
+          },
+          "primary": false,
+          "painted": true,
+          "files": {
+            "portrait": "chars/sx_zf_chain/ai/portrait.webp"
+          },
+          "sizes": {
+            "portrait": [
+              384,
+              384
+            ]
+          },
+          "animations": []
         }
       ]
     },
@@ -14334,6 +18350,25 @@
             "walk",
             "walk_side"
           ]
+        },
+        {
+          "style": "ai",
+          "styleName": {
+            "zh": "AI 手繪",
+            "en": "AI painted"
+          },
+          "primary": false,
+          "painted": true,
+          "files": {
+            "portrait": "chars/sx_cy_nun/ai/portrait.webp"
+          },
+          "sizes": {
+            "portrait": [
+              384,
+              384
+            ]
+          },
+          "animations": []
         }
       ]
     },
@@ -14396,6 +18431,40 @@
           "colours": {
             "portrait": 8,
             "sheet": 5
+          },
+          "animations": [
+            "idle",
+            "walk",
+            "walk_side",
+            "walk_up"
+          ]
+        },
+        {
+          "style": "ai",
+          "styleName": {
+            "zh": "AI 手繪",
+            "en": "AI painted"
+          },
+          "primary": false,
+          "painted": true,
+          "files": {
+            "portrait": "chars/tf_man/ai/portrait.webp",
+            "body": "chars/tf_man/ai/body.webp",
+            "front": "chars/tf_man/ai/front.webp",
+            "side": "chars/tf_man/ai/side.webp",
+            "back": "chars/tf_man/ai/back.webp",
+            "sheet": "chars/tf_man/ai/sheet.webp",
+            "sheetJson": "chars/tf_man/ai/sheet.json"
+          },
+          "sizes": {
+            "portrait": [
+              384,
+              384
+            ],
+            "frame": [
+              160,
+              184
+            ]
           },
           "animations": [
             "idle",
@@ -14472,6 +18541,40 @@
             "walk_side",
             "walk_up"
           ]
+        },
+        {
+          "style": "ai",
+          "styleName": {
+            "zh": "AI 手繪",
+            "en": "AI painted"
+          },
+          "primary": false,
+          "painted": true,
+          "files": {
+            "portrait": "chars/tf_woman/ai/portrait.webp",
+            "body": "chars/tf_woman/ai/body.webp",
+            "front": "chars/tf_woman/ai/front.webp",
+            "side": "chars/tf_woman/ai/side.webp",
+            "back": "chars/tf_woman/ai/back.webp",
+            "sheet": "chars/tf_woman/ai/sheet.webp",
+            "sheetJson": "chars/tf_woman/ai/sheet.json"
+          },
+          "sizes": {
+            "portrait": [
+              384,
+              384
+            ],
+            "frame": [
+              160,
+              184
+            ]
+          },
+          "animations": [
+            "idle",
+            "walk",
+            "walk_side",
+            "walk_up"
+          ]
         }
       ]
     },
@@ -14534,6 +18637,40 @@
           "colours": {
             "portrait": 9,
             "sheet": 6
+          },
+          "animations": [
+            "idle",
+            "walk",
+            "walk_side",
+            "walk_up"
+          ]
+        },
+        {
+          "style": "ai",
+          "styleName": {
+            "zh": "AI 手繪",
+            "en": "AI painted"
+          },
+          "primary": false,
+          "painted": true,
+          "files": {
+            "portrait": "chars/tf_oldman/ai/portrait.webp",
+            "body": "chars/tf_oldman/ai/body.webp",
+            "front": "chars/tf_oldman/ai/front.webp",
+            "side": "chars/tf_oldman/ai/side.webp",
+            "back": "chars/tf_oldman/ai/back.webp",
+            "sheet": "chars/tf_oldman/ai/sheet.webp",
+            "sheetJson": "chars/tf_oldman/ai/sheet.json"
+          },
+          "sizes": {
+            "portrait": [
+              384,
+              384
+            ],
+            "frame": [
+              160,
+              184
+            ]
           },
           "animations": [
             "idle",
@@ -14610,6 +18747,40 @@
             "walk_side",
             "walk_up"
           ]
+        },
+        {
+          "style": "ai",
+          "styleName": {
+            "zh": "AI 手繪",
+            "en": "AI painted"
+          },
+          "primary": false,
+          "painted": true,
+          "files": {
+            "portrait": "chars/tf_oldwoman/ai/portrait.webp",
+            "body": "chars/tf_oldwoman/ai/body.webp",
+            "front": "chars/tf_oldwoman/ai/front.webp",
+            "side": "chars/tf_oldwoman/ai/side.webp",
+            "back": "chars/tf_oldwoman/ai/back.webp",
+            "sheet": "chars/tf_oldwoman/ai/sheet.webp",
+            "sheetJson": "chars/tf_oldwoman/ai/sheet.json"
+          },
+          "sizes": {
+            "portrait": [
+              384,
+              384
+            ],
+            "frame": [
+              160,
+              184
+            ]
+          },
+          "animations": [
+            "idle",
+            "walk",
+            "walk_side",
+            "walk_up"
+          ]
         }
       ]
     },
@@ -14672,6 +18843,40 @@
           "colours": {
             "portrait": 10,
             "sheet": 6
+          },
+          "animations": [
+            "idle",
+            "walk",
+            "walk_side",
+            "walk_up"
+          ]
+        },
+        {
+          "style": "ai",
+          "styleName": {
+            "zh": "AI 手繪",
+            "en": "AI painted"
+          },
+          "primary": false,
+          "painted": true,
+          "files": {
+            "portrait": "chars/tf_child/ai/portrait.webp",
+            "body": "chars/tf_child/ai/body.webp",
+            "front": "chars/tf_child/ai/front.webp",
+            "side": "chars/tf_child/ai/side.webp",
+            "back": "chars/tf_child/ai/back.webp",
+            "sheet": "chars/tf_child/ai/sheet.webp",
+            "sheetJson": "chars/tf_child/ai/sheet.json"
+          },
+          "sizes": {
+            "portrait": [
+              384,
+              384
+            ],
+            "frame": [
+              160,
+              184
+            ]
           },
           "animations": [
             "idle",
@@ -14748,6 +18953,40 @@
             "walk_side",
             "walk_up"
           ]
+        },
+        {
+          "style": "ai",
+          "styleName": {
+            "zh": "AI 手繪",
+            "en": "AI painted"
+          },
+          "primary": false,
+          "painted": true,
+          "files": {
+            "portrait": "chars/tf_guard/ai/portrait.webp",
+            "body": "chars/tf_guard/ai/body.webp",
+            "front": "chars/tf_guard/ai/front.webp",
+            "side": "chars/tf_guard/ai/side.webp",
+            "back": "chars/tf_guard/ai/back.webp",
+            "sheet": "chars/tf_guard/ai/sheet.webp",
+            "sheetJson": "chars/tf_guard/ai/sheet.json"
+          },
+          "sizes": {
+            "portrait": [
+              384,
+              384
+            ],
+            "frame": [
+              160,
+              184
+            ]
+          },
+          "animations": [
+            "idle",
+            "walk",
+            "walk_side",
+            "walk_up"
+          ]
         }
       ]
     },
@@ -14810,6 +19049,40 @@
           "colours": {
             "portrait": 9,
             "sheet": 6
+          },
+          "animations": [
+            "idle",
+            "walk",
+            "walk_side",
+            "walk_up"
+          ]
+        },
+        {
+          "style": "ai",
+          "styleName": {
+            "zh": "AI 手繪",
+            "en": "AI painted"
+          },
+          "primary": false,
+          "painted": true,
+          "files": {
+            "portrait": "chars/tf_merchant/ai/portrait.webp",
+            "body": "chars/tf_merchant/ai/body.webp",
+            "front": "chars/tf_merchant/ai/front.webp",
+            "side": "chars/tf_merchant/ai/side.webp",
+            "back": "chars/tf_merchant/ai/back.webp",
+            "sheet": "chars/tf_merchant/ai/sheet.webp",
+            "sheetJson": "chars/tf_merchant/ai/sheet.json"
+          },
+          "sizes": {
+            "portrait": [
+              384,
+              384
+            ],
+            "frame": [
+              160,
+              184
+            ]
           },
           "animations": [
             "idle",
@@ -14886,6 +19159,40 @@
             "walk_side",
             "walk_up"
           ]
+        },
+        {
+          "style": "ai",
+          "styleName": {
+            "zh": "AI 手繪",
+            "en": "AI painted"
+          },
+          "primary": false,
+          "painted": true,
+          "files": {
+            "portrait": "chars/tf_innkeeper/ai/portrait.webp",
+            "body": "chars/tf_innkeeper/ai/body.webp",
+            "front": "chars/tf_innkeeper/ai/front.webp",
+            "side": "chars/tf_innkeeper/ai/side.webp",
+            "back": "chars/tf_innkeeper/ai/back.webp",
+            "sheet": "chars/tf_innkeeper/ai/sheet.webp",
+            "sheetJson": "chars/tf_innkeeper/ai/sheet.json"
+          },
+          "sizes": {
+            "portrait": [
+              384,
+              384
+            ],
+            "frame": [
+              160,
+              184
+            ]
+          },
+          "animations": [
+            "idle",
+            "walk",
+            "walk_side",
+            "walk_up"
+          ]
         }
       ]
     },
@@ -14948,6 +19255,40 @@
           "colours": {
             "portrait": 7,
             "sheet": 5
+          },
+          "animations": [
+            "idle",
+            "walk",
+            "walk_side",
+            "walk_up"
+          ]
+        },
+        {
+          "style": "ai",
+          "styleName": {
+            "zh": "AI 手繪",
+            "en": "AI painted"
+          },
+          "primary": false,
+          "painted": true,
+          "files": {
+            "portrait": "chars/tf_monk/ai/portrait.webp",
+            "body": "chars/tf_monk/ai/body.webp",
+            "front": "chars/tf_monk/ai/front.webp",
+            "side": "chars/tf_monk/ai/side.webp",
+            "back": "chars/tf_monk/ai/back.webp",
+            "sheet": "chars/tf_monk/ai/sheet.webp",
+            "sheetJson": "chars/tf_monk/ai/sheet.json"
+          },
+          "sizes": {
+            "portrait": [
+              384,
+              384
+            ],
+            "frame": [
+              160,
+              184
+            ]
           },
           "animations": [
             "idle",
@@ -15024,6 +19365,40 @@
             "walk_side",
             "walk_up"
           ]
+        },
+        {
+          "style": "ai",
+          "styleName": {
+            "zh": "AI 手繪",
+            "en": "AI painted"
+          },
+          "primary": false,
+          "painted": true,
+          "files": {
+            "portrait": "chars/tf_nun/ai/portrait.webp",
+            "body": "chars/tf_nun/ai/body.webp",
+            "front": "chars/tf_nun/ai/front.webp",
+            "side": "chars/tf_nun/ai/side.webp",
+            "back": "chars/tf_nun/ai/back.webp",
+            "sheet": "chars/tf_nun/ai/sheet.webp",
+            "sheetJson": "chars/tf_nun/ai/sheet.json"
+          },
+          "sizes": {
+            "portrait": [
+              384,
+              384
+            ],
+            "frame": [
+              160,
+              184
+            ]
+          },
+          "animations": [
+            "idle",
+            "walk",
+            "walk_side",
+            "walk_up"
+          ]
         }
       ]
     },
@@ -15086,6 +19461,40 @@
           "colours": {
             "portrait": 9,
             "sheet": 6
+          },
+          "animations": [
+            "idle",
+            "walk",
+            "walk_side",
+            "walk_up"
+          ]
+        },
+        {
+          "style": "ai",
+          "styleName": {
+            "zh": "AI 手繪",
+            "en": "AI painted"
+          },
+          "primary": false,
+          "painted": true,
+          "files": {
+            "portrait": "chars/tf_boatman/ai/portrait.webp",
+            "body": "chars/tf_boatman/ai/body.webp",
+            "front": "chars/tf_boatman/ai/front.webp",
+            "side": "chars/tf_boatman/ai/side.webp",
+            "back": "chars/tf_boatman/ai/back.webp",
+            "sheet": "chars/tf_boatman/ai/sheet.webp",
+            "sheetJson": "chars/tf_boatman/ai/sheet.json"
+          },
+          "sizes": {
+            "portrait": [
+              384,
+              384
+            ],
+            "frame": [
+              160,
+              184
+            ]
           },
           "animations": [
             "idle",
@@ -15162,6 +19571,40 @@
             "walk_side",
             "walk_up"
           ]
+        },
+        {
+          "style": "ai",
+          "styleName": {
+            "zh": "AI 手繪",
+            "en": "AI painted"
+          },
+          "primary": false,
+          "painted": true,
+          "files": {
+            "portrait": "chars/tf_bandit/ai/portrait.webp",
+            "body": "chars/tf_bandit/ai/body.webp",
+            "front": "chars/tf_bandit/ai/front.webp",
+            "side": "chars/tf_bandit/ai/side.webp",
+            "back": "chars/tf_bandit/ai/back.webp",
+            "sheet": "chars/tf_bandit/ai/sheet.webp",
+            "sheetJson": "chars/tf_bandit/ai/sheet.json"
+          },
+          "sizes": {
+            "portrait": [
+              384,
+              384
+            ],
+            "frame": [
+              160,
+              184
+            ]
+          },
+          "animations": [
+            "idle",
+            "walk",
+            "walk_side",
+            "walk_up"
+          ]
         }
       ]
     },
@@ -15224,6 +19667,40 @@
           "colours": {
             "portrait": 8,
             "sheet": 5
+          },
+          "animations": [
+            "idle",
+            "walk",
+            "walk_side",
+            "walk_up"
+          ]
+        },
+        {
+          "style": "ai",
+          "styleName": {
+            "zh": "AI 手繪",
+            "en": "AI painted"
+          },
+          "primary": false,
+          "painted": true,
+          "files": {
+            "portrait": "chars/tf_cultist/ai/portrait.webp",
+            "body": "chars/tf_cultist/ai/body.webp",
+            "front": "chars/tf_cultist/ai/front.webp",
+            "side": "chars/tf_cultist/ai/side.webp",
+            "back": "chars/tf_cultist/ai/back.webp",
+            "sheet": "chars/tf_cultist/ai/sheet.webp",
+            "sheetJson": "chars/tf_cultist/ai/sheet.json"
+          },
+          "sizes": {
+            "portrait": [
+              384,
+              384
+            ],
+            "frame": [
+              160,
+              184
+            ]
           },
           "animations": [
             "idle",
@@ -15300,6 +19777,40 @@
             "walk_side",
             "walk_up"
           ]
+        },
+        {
+          "style": "ai",
+          "styleName": {
+            "zh": "AI 手繪",
+            "en": "AI painted"
+          },
+          "primary": false,
+          "painted": true,
+          "files": {
+            "portrait": "chars/tf_scholar/ai/portrait.webp",
+            "body": "chars/tf_scholar/ai/body.webp",
+            "front": "chars/tf_scholar/ai/front.webp",
+            "side": "chars/tf_scholar/ai/side.webp",
+            "back": "chars/tf_scholar/ai/back.webp",
+            "sheet": "chars/tf_scholar/ai/sheet.webp",
+            "sheetJson": "chars/tf_scholar/ai/sheet.json"
+          },
+          "sizes": {
+            "portrait": [
+              384,
+              384
+            ],
+            "frame": [
+              160,
+              184
+            ]
+          },
+          "animations": [
+            "idle",
+            "walk",
+            "walk_side",
+            "walk_up"
+          ]
         }
       ]
     },
@@ -15362,6 +19873,40 @@
           "colours": {
             "portrait": 10,
             "sheet": 6
+          },
+          "animations": [
+            "idle",
+            "walk",
+            "walk_side",
+            "walk_up"
+          ]
+        },
+        {
+          "style": "ai",
+          "styleName": {
+            "zh": "AI 手繪",
+            "en": "AI painted"
+          },
+          "primary": false,
+          "painted": true,
+          "files": {
+            "portrait": "chars/tf_blacksmith/ai/portrait.webp",
+            "body": "chars/tf_blacksmith/ai/body.webp",
+            "front": "chars/tf_blacksmith/ai/front.webp",
+            "side": "chars/tf_blacksmith/ai/side.webp",
+            "back": "chars/tf_blacksmith/ai/back.webp",
+            "sheet": "chars/tf_blacksmith/ai/sheet.webp",
+            "sheetJson": "chars/tf_blacksmith/ai/sheet.json"
+          },
+          "sizes": {
+            "portrait": [
+              384,
+              384
+            ],
+            "frame": [
+              160,
+              184
+            ]
           },
           "animations": [
             "idle",
@@ -15438,6 +19983,40 @@
             "walk_side",
             "walk_up"
           ]
+        },
+        {
+          "style": "ai",
+          "styleName": {
+            "zh": "AI 手繪",
+            "en": "AI painted"
+          },
+          "primary": false,
+          "painted": true,
+          "files": {
+            "portrait": "chars/tf_fisherman/ai/portrait.webp",
+            "body": "chars/tf_fisherman/ai/body.webp",
+            "front": "chars/tf_fisherman/ai/front.webp",
+            "side": "chars/tf_fisherman/ai/side.webp",
+            "back": "chars/tf_fisherman/ai/back.webp",
+            "sheet": "chars/tf_fisherman/ai/sheet.webp",
+            "sheetJson": "chars/tf_fisherman/ai/sheet.json"
+          },
+          "sizes": {
+            "portrait": [
+              384,
+              384
+            ],
+            "frame": [
+              160,
+              184
+            ]
+          },
+          "animations": [
+            "idle",
+            "walk",
+            "walk_side",
+            "walk_up"
+          ]
         }
       ]
     },
@@ -15507,6 +20086,40 @@
             "walk_side",
             "walk_up"
           ]
+        },
+        {
+          "style": "ai",
+          "styleName": {
+            "zh": "AI 手繪",
+            "en": "AI painted"
+          },
+          "primary": false,
+          "painted": true,
+          "files": {
+            "portrait": "chars/tf_dancer/ai/portrait.webp",
+            "body": "chars/tf_dancer/ai/body.webp",
+            "front": "chars/tf_dancer/ai/front.webp",
+            "side": "chars/tf_dancer/ai/side.webp",
+            "back": "chars/tf_dancer/ai/back.webp",
+            "sheet": "chars/tf_dancer/ai/sheet.webp",
+            "sheetJson": "chars/tf_dancer/ai/sheet.json"
+          },
+          "sizes": {
+            "portrait": [
+              384,
+              384
+            ],
+            "frame": [
+              160,
+              184
+            ]
+          },
+          "animations": [
+            "idle",
+            "walk",
+            "walk_side",
+            "walk_up"
+          ]
         }
       ]
     },
@@ -15569,6 +20182,40 @@
           "colours": {
             "portrait": 10,
             "sheet": 5
+          },
+          "animations": [
+            "idle",
+            "walk",
+            "walk_side",
+            "walk_up"
+          ]
+        },
+        {
+          "style": "ai",
+          "styleName": {
+            "zh": "AI 手繪",
+            "en": "AI painted"
+          },
+          "primary": false,
+          "painted": true,
+          "files": {
+            "portrait": "chars/tf_beggar/ai/portrait.webp",
+            "body": "chars/tf_beggar/ai/body.webp",
+            "front": "chars/tf_beggar/ai/front.webp",
+            "side": "chars/tf_beggar/ai/side.webp",
+            "back": "chars/tf_beggar/ai/back.webp",
+            "sheet": "chars/tf_beggar/ai/sheet.webp",
+            "sheetJson": "chars/tf_beggar/ai/sheet.json"
+          },
+          "sizes": {
+            "portrait": [
+              384,
+              384
+            ],
+            "frame": [
+              160,
+              184
+            ]
           },
           "animations": [
             "idle",
@@ -15681,6 +20328,40 @@
             "walk",
             "walk_side"
           ]
+        },
+        {
+          "style": "ai",
+          "styleName": {
+            "zh": "AI 手繪",
+            "en": "AI painted"
+          },
+          "primary": false,
+          "painted": true,
+          "files": {
+            "portrait": "chars/yichangfeng/ai/portrait.webp",
+            "body": "chars/yichangfeng/ai/body.webp",
+            "front": "chars/yichangfeng/ai/front.webp",
+            "side": "chars/yichangfeng/ai/side.webp",
+            "back": "chars/yichangfeng/ai/back.webp",
+            "sheet": "chars/yichangfeng/ai/sheet.webp",
+            "sheetJson": "chars/yichangfeng/ai/sheet.json"
+          },
+          "sizes": {
+            "portrait": [
+              384,
+              384
+            ],
+            "frame": [
+              160,
+              184
+            ]
+          },
+          "animations": [
+            "idle",
+            "walk",
+            "walk_side",
+            "walk_up"
+          ]
         }
       ]
     },
@@ -15785,6 +20466,40 @@
             "idle",
             "walk",
             "walk_side"
+          ]
+        },
+        {
+          "style": "ai",
+          "styleName": {
+            "zh": "AI 手繪",
+            "en": "AI painted"
+          },
+          "primary": false,
+          "painted": true,
+          "files": {
+            "portrait": "chars/xiaowuying/ai/portrait.webp",
+            "body": "chars/xiaowuying/ai/body.webp",
+            "front": "chars/xiaowuying/ai/front.webp",
+            "side": "chars/xiaowuying/ai/side.webp",
+            "back": "chars/xiaowuying/ai/back.webp",
+            "sheet": "chars/xiaowuying/ai/sheet.webp",
+            "sheetJson": "chars/xiaowuying/ai/sheet.json"
+          },
+          "sizes": {
+            "portrait": [
+              384,
+              384
+            ],
+            "frame": [
+              160,
+              184
+            ]
+          },
+          "animations": [
+            "idle",
+            "walk",
+            "walk_side",
+            "walk_up"
           ]
         }
       ]
@@ -15891,6 +20606,25 @@
             "walk",
             "walk_side"
           ]
+        },
+        {
+          "style": "ai",
+          "styleName": {
+            "zh": "AI 手繪",
+            "en": "AI painted"
+          },
+          "primary": false,
+          "painted": true,
+          "files": {
+            "portrait": "chars/sx_physician/ai/portrait.webp"
+          },
+          "sizes": {
+            "portrait": [
+              384,
+              384
+            ]
+          },
+          "animations": []
         }
       ]
     },
@@ -15996,6 +20730,25 @@
             "walk",
             "walk_side"
           ]
+        },
+        {
+          "style": "ai",
+          "styleName": {
+            "zh": "AI 手繪",
+            "en": "AI painted"
+          },
+          "primary": false,
+          "painted": true,
+          "files": {
+            "portrait": "chars/sx_physician_f/ai/portrait.webp"
+          },
+          "sizes": {
+            "portrait": [
+              384,
+              384
+            ]
+          },
+          "animations": []
         }
       ]
     },
@@ -16101,6 +20854,25 @@
             "walk",
             "walk_side"
           ]
+        },
+        {
+          "style": "ai",
+          "styleName": {
+            "zh": "AI 手繪",
+            "en": "AI painted"
+          },
+          "primary": false,
+          "painted": true,
+          "files": {
+            "portrait": "chars/sx_thief/ai/portrait.webp"
+          },
+          "sizes": {
+            "portrait": [
+              384,
+              384
+            ]
+          },
+          "animations": []
         }
       ]
     },
@@ -16206,6 +20978,25 @@
             "walk",
             "walk_side"
           ]
+        },
+        {
+          "style": "ai",
+          "styleName": {
+            "zh": "AI 手繪",
+            "en": "AI painted"
+          },
+          "primary": false,
+          "painted": true,
+          "files": {
+            "portrait": "chars/sx_daoist/ai/portrait.webp"
+          },
+          "sizes": {
+            "portrait": [
+              384,
+              384
+            ]
+          },
+          "animations": []
         }
       ]
     },
@@ -16311,6 +21102,25 @@
             "walk",
             "walk_side"
           ]
+        },
+        {
+          "style": "ai",
+          "styleName": {
+            "zh": "AI 手繪",
+            "en": "AI painted"
+          },
+          "primary": false,
+          "painted": true,
+          "files": {
+            "portrait": "chars/sx_qin/ai/portrait.webp"
+          },
+          "sizes": {
+            "portrait": [
+              384,
+              384
+            ]
+          },
+          "animations": []
         }
       ]
     },
@@ -16416,6 +21226,25 @@
             "walk",
             "walk_side"
           ]
+        },
+        {
+          "style": "ai",
+          "styleName": {
+            "zh": "AI 手繪",
+            "en": "AI painted"
+          },
+          "primary": false,
+          "painted": true,
+          "files": {
+            "portrait": "chars/sx_qin_f/ai/portrait.webp"
+          },
+          "sizes": {
+            "portrait": [
+              384,
+              384
+            ]
+          },
+          "animations": []
         }
       ]
     },
@@ -16521,6 +21350,25 @@
             "walk",
             "walk_side"
           ]
+        },
+        {
+          "style": "ai",
+          "styleName": {
+            "zh": "AI 手繪",
+            "en": "AI painted"
+          },
+          "primary": false,
+          "painted": true,
+          "files": {
+            "portrait": "chars/sx_poison/ai/portrait.webp"
+          },
+          "sizes": {
+            "portrait": [
+              384,
+              384
+            ]
+          },
+          "animations": []
         }
       ]
     },
@@ -16626,6 +21474,25 @@
             "walk",
             "walk_side"
           ]
+        },
+        {
+          "style": "ai",
+          "styleName": {
+            "zh": "AI 手繪",
+            "en": "AI painted"
+          },
+          "primary": false,
+          "painted": true,
+          "files": {
+            "portrait": "chars/sx_strategist/ai/portrait.webp"
+          },
+          "sizes": {
+            "portrait": [
+              384,
+              384
+            ]
+          },
+          "animations": []
         }
       ]
     },
@@ -16731,6 +21598,25 @@
             "walk",
             "walk_side"
           ]
+        },
+        {
+          "style": "ai",
+          "styleName": {
+            "zh": "AI 手繪",
+            "en": "AI painted"
+          },
+          "primary": false,
+          "painted": true,
+          "files": {
+            "portrait": "chars/sx_teller/ai/portrait.webp"
+          },
+          "sizes": {
+            "portrait": [
+              384,
+              384
+            ]
+          },
+          "animations": []
         }
       ]
     },
@@ -16836,6 +21722,25 @@
             "walk",
             "walk_side"
           ]
+        },
+        {
+          "style": "ai",
+          "styleName": {
+            "zh": "AI 手繪",
+            "en": "AI painted"
+          },
+          "primary": false,
+          "painted": true,
+          "files": {
+            "portrait": "chars/sx_scholar/ai/portrait.webp"
+          },
+          "sizes": {
+            "portrait": [
+              384,
+              384
+            ]
+          },
+          "animations": []
         }
       ]
     },
@@ -16941,6 +21846,25 @@
             "walk",
             "walk_side"
           ]
+        },
+        {
+          "style": "ai",
+          "styleName": {
+            "zh": "AI 手繪",
+            "en": "AI painted"
+          },
+          "primary": false,
+          "painted": true,
+          "files": {
+            "portrait": "chars/sx_phantom/ai/portrait.webp"
+          },
+          "sizes": {
+            "portrait": [
+              384,
+              384
+            ]
+          },
+          "animations": []
         }
       ]
     }

@@ -11,6 +11,7 @@ A pixel-art character library for the games in this collection. Each character c
 | `snes` | SNES JRPG (FF6-like) | 48×48 in a blue menu window | 16×24 field sprite, 4-direction walk |
 | `gba` | GBA tactics (Fire Emblem-like) | 64×64, strict 16 colours, cel-shaded | 48×48 chunky battle sprite |
 | `dq` | 8-bit NES (Dragon Quest-like) | 48×48 window, 4 colours per 16×16 block | 16×16, 3 colours per 8×8 sprite, 2-frame walk |
+| `ai` | AI 手繪 / AI painted (Animagine XL 4.0, painted locally) | 384×384 transparent upper body, webp | front, side and back chibi paintings in a 160×184 cell, webp; stills, no animation |
 
 Characters so far:
 - The family from *Saga of Jiangdong*, drawn in the main 8-bit `nes` style, with their earlier styles kept as alternates:
@@ -148,6 +149,28 @@ show the same as pictures.
 - 奕碩 and Jasper have a mole just to their own right of the philtrum (the viewer's left of the groove under the
   nose); Jasper's is in every portrait style (nes grid; koei, family and dq via `src/chars/jasper.py` MOLE).
 
+## AI-painted variant (`ai`)
+
+The Longmen Tactics characters also come as AI paintings: the style `ai` (「AI 手繪」, "AI painted"). They were
+painted locally with **Animagine XL 4.0** (licence: CreativeML Open RAIL++-M) in the Longmen Tactics repo
+(`C:/LongmenTactics`, `tools/ai_art.py` and `tools/ai_chibi.py`): an upper-body portrait, and a chibi full body
+from the front, the side and the back (the chibis without the pixel LoRA), each on a flat background that is cut away.
+
+- `chars/<id>/ai/portrait.webp`: 384×384, transparent.
+- `chars/<id>/ai/front.webp`, `side.webp`, `back.webp`: the cut-out views (at most 156×176, soft edges); the side view
+  faces right, like every sheet here (it is painted looking left and flipped).
+- `chars/<id>/ai/body.webp`, `sheet.webp`, `sheet.json`: the same views in 160×184 cells, rows `idle` and `walk`
+  (the front view), `walk_side` and `walk_up` (the back); one still frame each, as there are no animation frames.
+- The variant and its style entry have `"painted": true`: the site draws them smooth (not pixelated) at any scale,
+  and the detail view shows the three views side by side instead of the sprite player. Characters whose chibis are
+  not painted yet have a portrait-only `ai` variant (no `sheet` in `files`).
+
+`python -P tools/ai_variant.py` (re)builds it for every character with art and merges it into `chars/index.json`,
+leaving everything else untouched. Re-run it when more paintings are done: views already cut are skipped (`--force`
+redoes them), and paintings still being written are skipped until the next run. `--src <path>` points at another
+Longmen Tactics checkout. A full `tools/export.py` rewrites index.json without the `ai` variant, so run
+`tools/ai_variant.py` again after it.
+
 ## Using the assets in a game
 
 ```
@@ -156,6 +179,7 @@ chars/<id>/<style>/portrait.png     the portrait, plus portrait@4x.png
 chars/<id>/<style>/body.png         first idle frame, plus body@4x.png
 chars/<id>/<style>/sheet.png        sprite sheet, one animation per row, plus sheet@4x.png
 chars/<id>/<style>/sheet.json       frameWidth/Height, anchor (feet), animations {row, frames, fps, loop, note}
+chars/<id>/ai/*.webp                the AI-painted variant (see above): webp, no @4x copies
 ```
 
 - Animation names include:

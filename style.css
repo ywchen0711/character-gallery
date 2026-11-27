@@ -126,3 +126,8 @@ canvas.nesframe { background: #000; border: 2px solid #fcfcfc; outline: 2px soli
 .hero canvas { background: #000; }
 /* v7: one roster picture per group */
 .hero-fig { margin: 0 0 10px; }
+/* v8: painted (AI) art is drawn smooth; its detail shows the three views side by side */
+canvas.painted { image-rendering: auto; }
+.frame[hidden] { display: none; }
+.frame.views { flex: 2 1 320px; }
+.viewbox { display: flex; gap: 10px; align-items: flex-end; justify-content: center; flex: 1; }
